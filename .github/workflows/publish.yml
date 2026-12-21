@@ -1,0 +1,23 @@
+name: Build and publish IG
+
+# Branch builds to this repo's GitHub Pages. Releases are published by
+# release.yml. The workflow itself lives in regionstockholm/fhir-ig-workflows.
+
+on:
+  push:
+    branches:
+      - main
+      - develop
+      - 'feature/**'
+      - 'support/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    uses: regionstockholm/fhir-ig-workflows/.github/workflows/build.yml@v1
+    with:
+      tx-server: https://tx.fhir.org/r4
+      publisher-version: '3.0.11'

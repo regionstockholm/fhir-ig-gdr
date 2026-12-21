@@ -1,0 +1,17 @@
+name: Prepare IG release
+
+on:
+  push:
+    tags:
+      - '*.*.*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    uses: regionstockholm/fhir-ig-workflows/.github/workflows/prepare-release.yml@v1
+    with:
+      tx-server: https://tx.fhir.org/r4
+      publisher-version: '3.0.11'

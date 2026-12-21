@@ -1,0 +1,14 @@
+{
+  "mode" : "milestone",
+  "status" : "release",
+  "sequence" : "Releases",
+  "desc" : "First publication.",
+  "first" : true,
+  "title" : "Region Stockholm FHIR Implementation Guide Template",
+  "category" : "Example",
+  "introduction" : "Template for Region Stockholm FHIR Implementation Guides.",
+  "ci-build" : "https://regionstockholm.github.io/<repo>",
+  "registry-description" : "FHIR Implementation Guide published by Region Stockholm.",
+  "registry-country" : "se",
+  "registry-authority" : "Region Stockholm"
+}
