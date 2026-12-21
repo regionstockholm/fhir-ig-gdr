@@ -1,8 +1,8 @@
-id: regionstockholm.example.template
-canonical: https://pub.regionstockholm.se/fhir/implementationguide/template
-name: RegionStockholmFHIRIGTemplate
-title: "Region Stockholm FHIR Implementation Guide Template"
-description: "Template for Region Stockholm FHIR Implementation Guides."
+id: regionstockholm.gdr
+canonical: https://pub.regionstockholm.se/fhir/implementationguide/gdr
+name: RegionStockholmGDR
+title: "Region Stockholm Genomic Data Repository FHIR Implementation Guide"
+description: "Region Stockholm GDR FHIR Implementation Guide."
 status: draft
 version: 0.1.0
 fhirVersion: 4.0.1
