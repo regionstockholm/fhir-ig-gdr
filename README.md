@@ -2,7 +2,7 @@
 
 This GitHub template provides a starting point for Region Stockholm FHIR Implementation Guides. It includes a sample FSH profile and instance, Swedish authoring pages, a Region Stockholm graphic profile, and GitHub Actions for validation, QA, branch builds, and release preparation.
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/regionstockholm/fhir-ig-template)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/regionstockholm/fhir-ig-gdr)
 
 ## Repositories and responsibilities
 
