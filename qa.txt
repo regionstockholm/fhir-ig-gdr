@@ -1,11 +1,11 @@
-RegionStockholmFHIRIGTemplate : Validation Results
+RegionStockholmGDR : Validation Results
 =========================================
 
 err = 0, warn = 0, info = 5, broken links = 0
 IG Publisher Version: 3.0.11
-Generated Mon Dec 21 10:01:44 UTC 2026. FHIR version 4.0.1 for regionstockholm.example.template#0.1.0 (canonical = https://pub.regionstockholm.se/fhir/implementationguide/template)
+Generated Mon Dec 21 10:13:59 UTC 2026. FHIR version 4.0.1 for regionstockholm.gdr#0.1.0 (canonical = https://pub.regionstockholm.se/fhir/implementationguide/gdr)
  Build Errors : 0 / 0 / 0
- /home/runner/work/fhir-ig-gdr/fhir-ig-gdr/fsh-generated/resources/ImplementationGuide-regionstockholm.example.template : 0 / 0 / 3
+ /home/runner/work/fhir-ig-gdr/fhir-ig-gdr/fsh-generated/resources/ImplementationGuide-regionstockholm.gdr : 0 / 0 / 3
  /home/runner/work/fhir-ig-gdr/fhir-ig-gdr/fsh-generated/resources/Patient-ExamplePatientExample : 0 / 0 / 1
  /home/runner/work/fhir-ig-gdr/fhir-ig-gdr/fsh-generated/resources/StructureDefinition-ExamplePatient : 0 / 0 / 4
 </table>
@@ -13,9 +13,9 @@ Generated Mon Dec 21 10:01:44 UTC 2026. FHIR version 4.0.1 for regionstockholm.e
 == n/a ==
 
 
-== fsh-generated/resources/ImplementationGuide-regionstockholm.example.template.json ==
-INFORMATION: ImplementationGuide/regionstockholm.example.template: ImplementationGuide.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
-INFORMATION: Resource: The resource ImplementationGuide/regionstockholm.example.template could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
+== fsh-generated/resources/ImplementationGuide-regionstockholm.gdr.json ==
+INFORMATION: ImplementationGuide/regionstockholm.gdr: ImplementationGuide.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
+INFORMATION: Resource: The resource ImplementationGuide/regionstockholm.gdr could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
 == fsh-generated/resources/Patient-ExamplePatientExample.json ==

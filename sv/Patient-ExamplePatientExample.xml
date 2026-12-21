@@ -3,7 +3,7 @@
 <Patient xmlns="http://hl7.org/fhir">
   <id value="ExamplePatientExample"/>
   <meta>
-    <profile value="https://pub.regionstockholm.se/fhir/implementationguide/template/StructureDefinition/ExamplePatient"/>
+    <profile value="https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/ExamplePatient"/>
   </meta>
   <language value="sv"/>
   <text>

@@ -1,4 +1,4 @@
-# Example Patient Example - Region Stockholm FHIR Implementation Guide Template v0.1.0
+# Example Patient Example - Region Stockholm Genomic Data Repository FHIR Implementation Guide v0.1.0
 
 ## Exempel Patient: Example Patient Example
 
@@ -17,7 +17,7 @@ Alex Example (official) Unknown, Födelsedatum: 1980-01-01 ( https://example.org
   "resourceType" : "Patient",
   "id" : "ExamplePatientExample",
   "meta" : {
-    "profile" : ["https://pub.regionstockholm.se/fhir/implementationguide/template/StructureDefinition/ExamplePatient"]
+    "profile" : ["https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/ExamplePatient"]
   },
   "identifier" : [{
     "system" : "https://example.org/identifier/patient-id",

@@ -5,14 +5,14 @@
 
 # - resource -------------------------------------------------------------------
 
-<https://pub.regionstockholm.se/fhir/implementationguide/template/Patient/ExamplePatientExample> a fhir:Patient ;
+<https://pub.regionstockholm.se/fhir/implementationguide/gdr/Patient/ExamplePatientExample> a fhir:Patient ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "ExamplePatientExample"] ;
   fhir:Resource.meta [
      fhir:Meta.profile [
-       fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/template/StructureDefinition/ExamplePatient" ;
+       fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/ExamplePatient" ;
        fhir:index 0 ;
-       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/template/StructureDefinition/ExamplePatient>
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/ExamplePatient>
      ]
   ] ;
   fhir:DomainResource.text [
@@ -38,7 +38,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<https://pub.regionstockholm.se/fhir/implementationguide/template/Patient/ExamplePatientExample.ttl> a owl:Ontology ;
+<https://pub.regionstockholm.se/fhir/implementationguide/gdr/Patient/ExamplePatientExample.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

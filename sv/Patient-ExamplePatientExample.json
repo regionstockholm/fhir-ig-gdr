@@ -2,7 +2,7 @@
   "resourceType" : "Patient",
   "id" : "ExamplePatientExample",
   "meta" : {
-    "profile" : ["https://pub.regionstockholm.se/fhir/implementationguide/template/StructureDefinition/ExamplePatient"]
+    "profile" : ["https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/ExamplePatient"]
   },
   "language" : "sv",
   "text" : {

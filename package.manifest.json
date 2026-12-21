@@ -1,7 +1,7 @@
 {
   "version" : "0.1.0",
   "fhirVersion" : ["4.0.1"],
-  "date" : "20261221100058",
-  "name" : "regionstockholm.example.template",
+  "date" : "20261221101329",
+  "name" : "regionstockholm.gdr",
   "jurisdiction" : "urn:iso:std:iso:3166#SE"
 }

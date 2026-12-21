@@ -1,4 +1,4 @@
-# regionstockholm.example.template#0.1.0: Region Stockholm FHIR Implementation Guide Template(sv)
+# regionstockholm.gdr#0.1.0: Region Stockholm Genomic Data Repository FHIR Implementation Guide(sv)
 
 ## Pages
 
@@ -27,7 +27,7 @@
 
 ### ImplementationGuides
 
-* [Region Stockholm FHIR Implementation Guide Template](sv/ImplementationGuide-regionstockholm.example.template.md)
+* [Region Stockholm Genomic Data Repository FHIR Implementation Guide](sv/ImplementationGuide-regionstockholm.gdr.md)
 
 ### Examples
 

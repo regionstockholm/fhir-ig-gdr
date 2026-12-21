@@ -1,4 +1,4 @@
-# Säkerhet och behörighet - Region Stockholm FHIR Implementation Guide Template v0.1.0
+# Säkerhet och behörighet - Region Stockholm Genomic Data Repository FHIR Implementation Guide v0.1.0
 
 ## Säkerhet och behörighet
 
