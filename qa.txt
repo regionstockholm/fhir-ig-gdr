@@ -3,7 +3,7 @@ RegionStockholmGDR : Validation Results
 
 err = 0, warn = 0, info = 5, broken links = 0
 IG Publisher Version: 3.0.11
-Generated Mon Dec 21 10:13:59 UTC 2026. FHIR version 4.0.1 for regionstockholm.gdr#0.1.0 (canonical = https://pub.regionstockholm.se/fhir/implementationguide/gdr)
+Generated Mon Dec 21 10:19:08 UTC 2026. FHIR version 4.0.1 for regionstockholm.gdr#0.1.0 (canonical = https://pub.regionstockholm.se/fhir/implementationguide/gdr)
  Build Errors : 0 / 0 / 0
  /home/runner/work/fhir-ig-gdr/fhir-ig-gdr/fsh-generated/resources/ImplementationGuide-regionstockholm.gdr : 0 / 0 / 3
  /home/runner/work/fhir-ig-gdr/fhir-ig-gdr/fsh-generated/resources/Patient-ExamplePatientExample : 0 / 0 / 1

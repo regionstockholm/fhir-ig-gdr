@@ -14,7 +14,7 @@
   "name" : "RegionStockholmGDR",
   "title" : "Region Stockholm Genomic Data Repository FHIR Implementation Guide",
   "status" : "draft",
-  "date" : "2026-12-21T10:13:29+00:00",
+  "date" : "2026-12-21T10:18:28+00:00",
   "publisher" : "Region Stockholm",
   "contact" : [{
     "name" : "Region Stockholm",
