@@ -1,0 +1,14 @@
+[{
+  "id" : "regionstockholm.example.template",
+  "type" : "ImplementationGuide",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/template/ImplementationGuide/regionstockholm.example.template",
+  "version" : "0.1.0",
+  "name" : "RegionStockholmFHIRIGTemplate"
+},
+{
+  "id" : "ExamplePatient",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/template/StructureDefinition/ExamplePatient",
+  "version" : "0.1.0",
+  "name" : "ExamplePatient"
+}]

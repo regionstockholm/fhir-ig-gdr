@@ -1,0 +1,11 @@
+RegionStockholmFHIRIGTemplate
+=========================================
+
+/home/runner/work/fhir-ig-gdr/fhir-ig-gdr/fsh-generated/resources/ImplementationGuide-regionstockholm.example.template.json: line 1, col 1550, Info - There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language (INVALID)
+/home/runner/work/fhir-ig-gdr/fhir-ig-gdr/fsh-generated/resources/ImplementationGuide-regionstockholm.example.template.json: line 0, col 0, Info - The resource ImplementationGuide/regionstockholm.example.template could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html) (BUSINESSRULE)
+/home/runner/work/fhir-ig-gdr/fhir-ig-gdr/fsh-generated/resources/StructureDefinition-ExamplePatient.json: line 1, col 18358, Info - There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language (INVALID)
+/home/runner/work/fhir-ig-gdr/fhir-ig-gdr/fsh-generated/resources/StructureDefinition-ExamplePatient.json: line 1, col 26740, Info - extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 är föråldrad med noteringen: 'Use additionalBinding extension or element instead' (BUSINESSRULE)
+/home/runner/work/fhir-ig-gdr/fhir-ig-gdr/fsh-generated/resources/StructureDefinition-ExamplePatient.json: line 0, col 0, Info - The resource StructureDefinition/ExamplePatient could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html) (BUSINESSRULE)
+
+err = 0, warn = 0, info = 5, broken links = 0
+IG Publisher Version: 3.0.11

@@ -1,0 +1,34 @@
+# regionstockholm.example.template#0.1.0: Region Stockholm FHIR Implementation Guide Template(sv)
+
+## Pages
+
+* [Hem](index.md)
+* [Nedladdningar](downloads.md)
+* [Förväntade svar](expected-responses.md)
+* [Mappning till profiler](mappings.md)
+* [Informationsunderlag](information-basis.md)
+* [Om](about.md)
+* [Användningsfall](use-cases.md)
+* [Felhantering](error-handling.md)
+* [Versionshistorik](version-history.md)
+* [Inledning](introduction.md)
+* [Roller och ansvar](roles-and-responsibilities.md)
+* [CapabilityStatement](capabilitystatement.md)
+* [REST-interaktioner och sökparametrar](rest-interactions.md)
+* [Testning och validering](testing.md)
+* [Säkerhet och behörighet](security.md)
+* [Sammanfattning av artefakter](artifacts.md)
+
+## Resources
+
+### Resource Profiles
+
+* [Example Patient](StructureDefinition-ExamplePatient.md)
+
+### ImplementationGuides
+
+* [Region Stockholm FHIR Implementation Guide Template](ImplementationGuide-regionstockholm.example.template.md)
+
+### Examples
+
+* [ExamplePatientExample (Patient)](Patient-ExamplePatientExample.md)
