@@ -21,6 +21,10 @@ parameters:
   usage-stats-opt-out: true
   i18n-default-lang: sv
 
+dependencies:
+  hl7.fhir.us.core: 9.0.0
+  hl7.fhir.uv.genomics-reporting: 3.0.0
+  
 pages:
   index.md:
     title: Hem
