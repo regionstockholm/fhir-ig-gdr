@@ -1,0 +1,14 @@
+[{
+  "id" : "regionstockholm.gdr",
+  "type" : "ImplementationGuide",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ImplementationGuide/regionstockholm.gdr",
+  "version" : "0.1.0",
+  "name" : "RegionStockholmGDR"
+},
+{
+  "id" : "ExamplePatient",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/ExamplePatient",
+  "version" : "0.1.0",
+  "name" : "ExamplePatient"
+}]
