@@ -1,7 +1,301 @@
 [{
+  "id" : "GDRCapabilityStatement",
+  "type" : "CapabilityStatement",
+  "url" : "https://pub.regionstockholm.se/fhir/gdr/CapabilityStatement/GDRCapabilityStatement",
+  "version" : "0.1.0",
+  "name" : "GDRCapabilityStatement"
+},
+{
+  "id" : "stockholm-genomic-device-type-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-device-type-cs",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicDeviceTypeCS"
+},
+{
+  "id" : "stockholm-genomic-draft-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicDraftCS"
+},
+{
+  "id" : "stockholm-genomic-read-type-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-read-type-cs",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicReadTypeCS"
+},
+{
+  "id" : "stockholm-genomic-study-data-format-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicStudyDataFormatCS"
+},
+{
+  "id" : "stockholm-genomic-study-type-cs",
+  "type" : "CodeSystem",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-type-cs",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicStudyTypeCS"
+},
+{
   "id" : "regionstockholm.gdr",
   "type" : "ImplementationGuide",
   "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ImplementationGuide/regionstockholm.gdr",
   "version" : "0.1.0",
   "name" : "RegionStockholmGDR"
+},
+{
+  "id" : "Stockholm-genomic-study-procedure",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/Stockholm-genomic-study-procedure",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicStudyProcedure"
+},
+{
+  "id" : "StockholmGenomicProcedureExtensionLibraryPreparation",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/StockholmGenomicProcedureExtensionLibraryPreparation",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicProcedureExtensionLibraryPreparation"
+},
+{
+  "id" : "stockholm-genomic-analysis-extension-pedigree",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-analysis-extension-pedigree",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicAnalysisExtensionPedigree"
+},
+{
+  "id" : "stockholm-genomic-bundle",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-bundle",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicBundle"
+},
+{
+  "id" : "stockholm-genomic-data-file",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-data-file",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicDataFile"
+},
+{
+  "id" : "stockholm-genomic-datafile-extension-specimen",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-datafile-extension-specimen",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicDataFileExtensionSpecimen"
+},
+{
+  "id" : "stockholm-genomic-device",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-device",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicDevice"
+},
+{
+  "id" : "stockholm-genomic-extension-device-documentation",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-extension-device-documentation",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicExtensionDeviceDocumentation"
+},
+{
+  "id" : "stockholm-genomic-extension-specimen",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-extension-specimen",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicExtensionSpecimen"
+},
+{
+  "id" : "stockholm-genomic-library-preparation-extension-panel-name",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-library-preparation-extension-panel-name",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicLibraryPreparationExtensionPanelName"
+},
+{
+  "id" : "stockholm-genomic-nas-number-of-reads",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-nas-number-of-reads",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicNucleicAcidSequencingExtensionNumberOfReads"
+},
+{
+  "id" : "stockholm-genomic-nas-read-cycle",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-nas-read-cycle",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicNucleicAcidSequencingExtensionReadCycle"
+},
+{
+  "id" : "stockholm-genomic-nucleic-acid-sequencing-extension-result",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-nucleic-acid-sequencing-extension-result",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicNucleicAcidSequencingExtensionResult"
+},
+{
+  "id" : "stockholm-genomic-patient",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-patient",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicPatient"
+},
+{
+  "id" : "stockholm-genomic-procedure-extension-focus",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-extension-focus",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicProcedureExtensionFocus"
+},
+{
+  "id" : "stockholm-genomic-procedure-extension-laboratory-process",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-extension-laboratory-process",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicProcedureExtensionLaboratoryProcess"
+},
+{
+  "id" : "stockholm-genomic-procedure-extension-nucleic-acid-sequencing",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-extension-nucleic-acid-sequencing",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicProcedureExtensionNucleicAcidSequencing"
+},
+{
+  "id" : "stockholm-genomic-procedure-laboratory-process",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-laboratory-process",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicProcedureLaboratoryProcess"
+},
+{
+  "id" : "stockholm-genomic-procedure-library-preparation",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-library-preparation",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicProcedureLibraryPreparation"
+},
+{
+  "id" : "stockholm-genomic-procedure-nucleic-acid-sequencing",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-nucleic-acid-sequencing",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicProcedureNucleicAcidSequencing"
+},
+{
+  "id" : "stockholm-genomic-related-person",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-related-person",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicRelatedPerson"
+},
+{
+  "id" : "stockholm-genomic-specimen",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-specimen",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicSpecimen"
+},
+{
+  "id" : "stockholm-genomic-specimen-extension-source",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-specimen-extension-source",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicSpecimenExtensionSource"
+},
+{
+  "id" : "stockholm-genomic-specimen-extension-tumour-specimen",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-specimen-extension-tumour-specimen",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicSpecimenExtensionTumourSpecimen"
+},
+{
+  "id" : "stockholm-genomic-study-analysis-extension-analysis-pipeline",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-study-analysis-extension-analysis-pipeline",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicStudyAnalysisExtensionAnalysisPipeline"
+},
+{
+  "id" : "stockholm-genomic-study-analysis-procedure",
+  "type" : "StructureDefinition",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-study-analysis-procedure",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicStudyAnalysisProcedure"
+},
+{
+  "id" : "Stockholm-genomic-study-type-vs",
+  "type" : "ValueSet",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/Stockholm-genomic-study-type-vs",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicStudyTypeVS"
+},
+{
+  "id" : "stockholm-genomic-analysis-focus",
+  "type" : "ValueSet",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-analysis-focus",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicAnalysisFocusVS"
+},
+{
+  "id" : "stockholm-genomic-analysis-method",
+  "type" : "ValueSet",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-analysis-method",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicAnalysisMethodVS"
+},
+{
+  "id" : "stockholm-genomic-device-status-vs",
+  "type" : "ValueSet",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-device-status-vs",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicDeviceStatusVS"
+},
+{
+  "id" : "stockholm-genomic-device-type-vs",
+  "type" : "ValueSet",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-device-type-vs",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicDeviceTypeVS"
+},
+{
+  "id" : "stockholm-genomic-procedure-status-vs",
+  "type" : "ValueSet",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-procedure-status-vs",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicProcedureStatusVS"
+},
+{
+  "id" : "stockholm-genomic-read-type-vs",
+  "type" : "ValueSet",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-read-type-vs",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicNucleicAcidSequencingReadTypeVS"
+},
+{
+  "id" : "stockholm-genomic-specimen-source",
+  "type" : "ValueSet",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-specimen-source",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicSpecimenSourceVS"
+},
+{
+  "id" : "stockholm-genomic-specimen-type",
+  "type" : "ValueSet",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-specimen-type",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicSpecimenTypeVS"
+},
+{
+  "id" : "stockholm-genomic-study-data-format-vs",
+  "type" : "ValueSet",
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-study-data-format-vs",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicStudyDataFormatVS"
 }]

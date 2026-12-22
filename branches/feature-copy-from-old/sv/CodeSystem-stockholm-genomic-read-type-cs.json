@@ -1,0 +1,43 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "stockholm-genomic-read-type-cs",
+  "language" : "sv",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: CodeSystem stockholm-genomic-read-type-cs</b></p><a name=\"stockholm-genomic-read-type-cs\"> </a><a name=\"hcstockholm-genomic-read-type-cs\"> </a><p>Detta case-insensitive kodsystem <code>https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-read-type-cs</code> definierar följande koder:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Kod</b></td><td><b>Visning</b></td></tr><tr><td style=\"white-space:nowrap\">PE<a name=\"stockholm-genomic-read-type-cs-PE\"> </a></td><td>Paired-end read</td></tr><tr><td style=\"white-space:nowrap\">SE<a name=\"stockholm-genomic-read-type-cs-SE\"> </a></td><td>Single-end read</td></tr></table></div>"
+  },
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-read-type-cs",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicReadTypeCS",
+  "title" : "Stockholm Genomic Read Type CodeSystem",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-22T11:24:06+00:00",
+  "publisher" : "Region Stockholm",
+  "contact" : [{
+    "name" : "Region Stockholm",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.regionstockholm.se"
+    }]
+  }],
+  "description" : "Read type used in nucleic acid sequencing quality parameters.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "SE",
+      "display" : "Sweden"
+    }]
+  }],
+  "caseSensitive" : false,
+  "content" : "complete",
+  "count" : 2,
+  "concept" : [{
+    "code" : "PE",
+    "display" : "Paired-end read"
+  },
+  {
+    "code" : "SE",
+    "display" : "Single-end read"
+  }]
+}

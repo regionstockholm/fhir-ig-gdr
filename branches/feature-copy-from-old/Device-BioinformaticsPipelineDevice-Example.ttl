@@ -1,0 +1,60 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pub.regionstockholm.se/fhir/implementationguide/gdr/Device/BioinformaticsPipelineDevice-Example> a fhir:Device ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "BioinformaticsPipelineDevice-Example"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-device" ;
+       fhir:index 0 ;
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-device>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: Device BioinformaticsPipelineDevice-Example</b></p><a name=\"BioinformaticsPipelineDevice-Example\"> </a><a name=\"hcBioinformaticsPipelineDevice-Example\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-stockholm-genomic-device.html\">Stockholm Device</a></p></div><p><b>Stockholm Genomic Extension Device Documentation</b>: urn:placeholder:device-documentation:bioinformatics-pipeline</p><p><b>identifier</b>: <a href=\"http://terminology.hl7.org/6.1.0/NamingSystem-uri.html\" title=\"As defined by RFC 3986 (http://www.ietf.org/rfc/rfc3986.txt)(with many schemes defined in many RFCs). For OIDs and UUIDs, use the URN form (urn:oid:(note: lowercase) and urn:uuid:). See http://www.ietf.org/rfc/rfc3001.txt and http://www.ietf.org/rfc/rfc4122.txt &#xD;&#xA;&#xD;&#xA;This oid is used as an identifier II.root to indicate the the extension is an absolute URI (technically, an IRI). Typically, this is used for OIDs and GUIDs. Note that when this OID is used with OIDs and GUIDs, the II.extension should start with urn:oid or urn:uuid: &#xD;&#xA;&#xD;&#xA;Note that this OID is created to aid with interconversion between CDA and FHIR - FHIR uses urn:ietf:rfc:3986 as equivalent to this OID. URIs as identifiers appear more commonly in FHIR.&#xD;&#xA;&#xD;&#xA;This OID may also be used in CD.codeSystem.\">Uniform Resource Identifier (URI)</a>/urn:uuid:1b6b25f0-1a1f-4b66-9c3e-9df2a9c6d0a1</p><p><b>status</b>: Active</p><p><b>manufacturer</b>: Laboratory - Bioinformatics</p><p><b>serialNumber</b>: BIOINF-PIPELINE-0001</p><h3>DeviceNames</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Name</b></td><td><b>Type</b></td></tr><tr><td style=\"display: none\">*</td><td>GDR Bioinformatic Variant Calling Pipeline</td><td>Model name</td></tr></table><p><b>type</b>: <span title=\"Koder:{https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-device-type-cs bioinformatic-pipeline}\">Bioinformatic pipeline</span></p><h3>Versions</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Value</b></td></tr><tr><td style=\"display: none\">*</td><td>v2.3.1</td></tr></table></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-extension-device-documentation" ] ;
+     fhir:Extension.valueUri [ fhir:value "urn:placeholder:device-documentation:bioinformatics-pipeline" ]
+  ] ;
+  fhir:Device.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "urn:ietf:rfc:3986" ] ;
+     fhir:Identifier.value [ fhir:value "urn:uuid:1b6b25f0-1a1f-4b66-9c3e-9df2a9c6d0a1" ]
+  ] ;
+  fhir:Device.status [ fhir:value "active"] ;
+  fhir:Device.manufacturer [ fhir:value "Laboratory - Bioinformatics"] ;
+  fhir:Device.serialNumber [ fhir:value "BIOINF-PIPELINE-0001"] ;
+  fhir:Device.deviceName [
+     fhir:index 0 ;
+     fhir:Device.deviceName.name [ fhir:value "GDR Bioinformatic Variant Calling Pipeline" ] ;
+     fhir:Device.deviceName.type [ fhir:value "model-name" ]
+  ] ;
+  fhir:Device.type [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-device-type-cs" ] ;
+       fhir:Coding.code [ fhir:value "bioinformatic-pipeline" ] ;
+       fhir:Coding.display [ fhir:value "Bioinformatic pipeline" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "Bioinformatic pipeline" ]
+  ] ;
+  fhir:Device.version [
+     fhir:index 0 ;
+     fhir:Device.version.value [ fhir:value "v2.3.1" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://pub.regionstockholm.se/fhir/implementationguide/gdr/Device/BioinformaticsPipelineDevice-Example.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

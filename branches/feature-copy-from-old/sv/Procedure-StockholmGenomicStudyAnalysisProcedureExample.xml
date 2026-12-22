@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Procedure xmlns="http://hl7.org/fhir">
+  <id value="StockholmGenomicStudyAnalysisProcedureExample"/>
+  <meta>
+    <profile value="https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-study-analysis-procedure"/>
+  </meta>
+  <language value="sv"/>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: Procedure StockholmGenomicStudyAnalysisProcedureExample</b></p><a name="StockholmGenomicStudyAnalysisProcedureExample"> </a><a name="hcStockholmGenomicStudyAnalysisProcedureExample"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-stockholm-genomic-study-analysis-procedure.html">Stockholm Genomic Study Analysis Procedure</a></p></div><p><b>Stockholm Genomic Study Analysis Extension Analysis Pipeline</b>: <a href="Device-BioinformaticsPipelineDevice-Example.html">Device: extension = urn:placeholder:device-documentation:bioinformatics-pipeline; identifier = UUID:1b6b25f0-1a1f-4b66-9c3e-9df2a9c6d0a1; status = active; manufacturer = Laboratory - Bioinformatics; serialNumber = BIOINF-PIPELINE-0001; type = Bioinformatic pipeline</a></p><p><b>status</b>: Completed</p><p><b>category</b>: <span title="Koder:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}">Laboratory</span></p><p><b>subject</b>: <a href="Patient-StockholmGenomicPatientExample.html">Anonym patient Female, Födelsedatum: 1985-01-01 ( urn:oid:1.2.3.4.5#P-1001)</a></p></div>
+  </text>
+  <extension url="https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-study-analysis-extension-analysis-pipeline">
+    <valueReference>
+      <reference value="Device/BioinformaticsPipelineDevice-Example"/>
+    </valueReference>
+  </extension>
+  <status value="completed"/>
+  <category>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/observation-category"/>
+      <code value="laboratory"/>
+    </coding>
+  </category>
+  <subject>
+    <reference value="Patient/StockholmGenomicPatientExample"/>
+  </subject>
+</Procedure>

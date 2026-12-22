@@ -1,0 +1,49 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pub.regionstockholm.se/fhir/implementationguide/gdr/Procedure/StockholmGenomicStudyAnalysisProcedureExample> a fhir:Procedure ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "StockholmGenomicStudyAnalysisProcedureExample"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-study-analysis-procedure" ;
+       fhir:index 0 ;
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-study-analysis-procedure>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: Procedure StockholmGenomicStudyAnalysisProcedureExample</b></p><a name=\"StockholmGenomicStudyAnalysisProcedureExample\"> </a><a name=\"hcStockholmGenomicStudyAnalysisProcedureExample\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-stockholm-genomic-study-analysis-procedure.html\">Stockholm Genomic Study Analysis Procedure</a></p></div><p><b>Stockholm Genomic Study Analysis Extension Analysis Pipeline</b>: <a href=\"Device-BioinformaticsPipelineDevice-Example.html\">Device: extension = urn:placeholder:device-documentation:bioinformatics-pipeline; identifier = UUID:1b6b25f0-1a1f-4b66-9c3e-9df2a9c6d0a1; status = active; manufacturer = Laboratory - Bioinformatics; serialNumber = BIOINF-PIPELINE-0001; type = Bioinformatic pipeline</a></p><p><b>status</b>: Completed</p><p><b>category</b>: <span title=\"Koder:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>subject</b>: <a href=\"Patient-StockholmGenomicPatientExample.html\">Anonym patient Female, Födelsedatum: 1985-01-01 ( urn:oid:1.2.3.4.5#P-1001)</a></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-study-analysis-extension-analysis-pipeline" ] ;
+     fhir:Extension.valueReference [
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Device/BioinformaticsPipelineDevice-Example> ;
+       fhir:Reference.reference [ fhir:value "Device/BioinformaticsPipelineDevice-Example" ]
+     ]
+  ] ;
+  fhir:Procedure.status [ fhir:value "completed"] ;
+  fhir:Procedure.category [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/observation-category" ] ;
+       fhir:Coding.code [ fhir:value "laboratory" ]
+     ]
+  ] ;
+  fhir:Procedure.subject [
+     fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Patient/StockholmGenomicPatientExample> ;
+     fhir:Reference.reference [ fhir:value "Patient/StockholmGenomicPatientExample" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://pub.regionstockholm.se/fhir/implementationguide/gdr/Procedure/StockholmGenomicStudyAnalysisProcedureExample.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

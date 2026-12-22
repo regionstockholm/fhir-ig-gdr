@@ -1,3 +1,848 @@
 {
-  "codeSystems" : []
+  "codeSystems" : [{
+    "url" : "http://hl7.org/fhir/ValueSet/administrative-gender",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "AdministrativeGender",
+    "title" : "AdministrativeGender",
+    "description" : "The gender of a person used for administrative purposes.",
+    "systems" : ["http://hl7.org/fhir/administrative-gender"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-patient.html" : "Stockholm Genomic Patient",
+    "StructureDefinition-stockholm-genomic-related-person.html" : "Stockholm Genomic Related Person"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/body-site",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SNOMEDCTBodyStructures",
+    "title" : "SNOMED CT Body Structures",
+    "description" : "This value set includes all codes from [SNOMED CT](http://snomed.info/sct) where concept is-a 442083009 (Anatomical or acquired body site (body structure)).",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.141"],
+    "sources" : ["2.16.840.1.113883.4.642.3.141"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-specimen.html" : "Stockholm Genomic Specimen",
+    "StructureDefinition-stockholm-genomic-study-analysis-procedure.html" : "Stockholm Genomic Study Analysis Procedure",
+    "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process",
+    "StructureDefinition-stockholm-genomic-procedure-nucleic-acid-sequencing.html" : "Stockholm Nucleic Acid Sequencing",
+    "StructureDefinition-Stockholm-genomic-study-procedure.html" : "Stockholm Genomic Study",
+    "StructureDefinition-stockholm-genomic-procedure-library-preparation.html" : "Stockholm Genomic Library Preparation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/bundle-type",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "BundleType",
+    "title" : "BundleType",
+    "description" : "Indicates the purpose of a bundle - how it is intended to be used.",
+    "systems" : ["http://hl7.org/fhir/bundle-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.620"],
+    "sources" : ["2.16.840.1.113883.4.642.3.620"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-bundle.html" : "Stockholm Genomic Submission Bundle"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/c80-doc-typecodes",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "DocumentTypeValueSet",
+    "title" : "Document Type Value Set",
+    "description" : "This is the code specifying the precise type of document (e.g. Pulmonary History and  Physical, Discharge Summary, Ultrasound Report, etc.). The Document Type value set includes all LOINC  values listed in HITSP C80 Table 2-144 Document Class Value Set Definition above used for Document Class,  and all LOINC values whose SCALE is DOC in the LOINC database.",
+    "systems" : ["http://loinc.org"],
+    "oids" : ["2.16.840.1.113883.3.88.12.80.47"],
+    "sources" : ["2.16.840.1.113883.3.88.12.80.47"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-data-file.html" : "Stockholm Genomic Data File"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/c80-facilitycodes",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "FacilityTypeCodeValueSet",
+    "title" : "Facility Type Code Value Set",
+    "description" : "This is the code representing the type of organizational setting where the clinical encounter, service, interaction, or treatment occurred. The value set used for Healthcare Facility Type has been defined by HITSP to be the value set reproduced from HITSP C80 Table 2-147.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.3.88.12.80.67"],
+    "sources" : ["2.16.840.1.113883.3.88.12.80.67"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-data-file.html" : "Stockholm Genomic Data File"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/c80-practice-codes",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "PracticeSettingCodeValueSet",
+    "title" : "Practice Setting Code Value Set",
+    "description" : "This is the code representing the clinical specialty of the clinician or provider who interacted with, treated, or provided a service to/for the patient. The value set used for clinical specialty has been limited by HITSP to the value set reproduced from HITSP C80 Table 2-149 Clinical Specialty Value Set Definition.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.3.88.12.80.72"],
+    "sources" : ["2.16.840.1.113883.3.88.12.80.72"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-data-file.html" : "Stockholm Genomic Data File"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/composition-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "CompositionStatus",
+    "title" : "CompositionStatus",
+    "description" : "The workflow/clinical status of the composition.",
+    "systems" : ["http://hl7.org/fhir/composition-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.241"],
+    "sources" : ["2.16.840.1.113883.4.642.3.241"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-data-file.html" : "Stockholm Genomic Data File"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/condition-code",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "Condition/Problem/DiagnosisCodes",
+    "title" : "Condition/Problem/Diagnosis Codes",
+    "description" : "Example value set for Condition/Problem/Diagnosis codes.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.161"],
+    "sources" : ["2.16.840.1.113883.4.642.3.161"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-study-analysis-procedure.html" : "Stockholm Genomic Study Analysis Procedure",
+    "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process",
+    "StructureDefinition-stockholm-genomic-procedure-nucleic-acid-sequencing.html" : "Stockholm Nucleic Acid Sequencing",
+    "StructureDefinition-Stockholm-genomic-study-procedure.html" : "Stockholm Genomic Study",
+    "StructureDefinition-stockholm-genomic-procedure-library-preparation.html" : "Stockholm Genomic Library Preparation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/device-action",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedureDeviceActionCodes",
+    "title" : "Procedure Device Action Codes",
+    "description" : "Example codes indicating the change that happened to the device during the procedure.  Note that these are in no way complete and might not even be appropriate for some uses.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.425"],
+    "sources" : ["2.16.840.1.113883.4.642.3.425"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-study-analysis-procedure.html" : "Stockholm Genomic Study Analysis Procedure",
+    "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process",
+    "StructureDefinition-stockholm-genomic-procedure-nucleic-acid-sequencing.html" : "Stockholm Nucleic Acid Sequencing",
+    "StructureDefinition-Stockholm-genomic-study-procedure.html" : "Stockholm Genomic Study",
+    "StructureDefinition-stockholm-genomic-procedure-library-preparation.html" : "Stockholm Genomic Library Preparation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/device-kind",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "FHIRDeviceTypes",
+    "title" : "FHIR Device Types",
+    "description" : "Codes used to identify medical devices. Includes concepts from SNOMED CT (http://www.snomed.org/) where concept is-a 49062001 (Device)  and is provided as a suggestive example.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.208"],
+    "sources" : ["2.16.840.1.113883.4.642.3.208"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-study-analysis-procedure.html" : "Stockholm Genomic Study Analysis Procedure",
+    "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process",
+    "StructureDefinition-stockholm-genomic-procedure-nucleic-acid-sequencing.html" : "Stockholm Nucleic Acid Sequencing",
+    "StructureDefinition-Stockholm-genomic-study-procedure.html" : "Stockholm Genomic Study",
+    "StructureDefinition-stockholm-genomic-procedure-library-preparation.html" : "Stockholm Genomic Library Preparation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/device-nametype",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "DeviceNameType",
+    "title" : "DeviceNameType",
+    "description" : "The type of name the device is referred by.",
+    "systems" : ["http://hl7.org/fhir/device-nametype"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1083"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1083"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-device.html" : "Stockholm Device"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/device-status-reason",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "FHIRDeviceStatusReason",
+    "title" : "FHIRDeviceStatusReason",
+    "description" : "The availability status reason of the device.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/device-status-reason"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1081"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1081"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-device.html" : "Stockholm Device"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/document-classcodes",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "DocumentClassValueSet",
+    "title" : "Document Class Value Set",
+    "description" : "This is the code specifying the high-level kind of document (e.g. Prescription, Discharge Summary, Report, etc.). Note: Class code for documents comes from LOINC, and is based upon one of the following:The type of service described by the document. It is described at a very high level in Section 7.3 of the LOINC Manual. The type study performed. It was determined by identifying modalities for study reports. The section of the chart where the document is placed. It was determined from the SETs created for Claims Attachment requests.",
+    "systems" : ["http://loinc.org"],
+    "oids" : ["2.16.840.1.113883.3.88.12.80.46"],
+    "sources" : ["2.16.840.1.113883.3.88.12.80.46"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-data-file.html" : "Stockholm Genomic Data File"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/document-reference-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "DocumentReferenceStatus",
+    "title" : "DocumentReferenceStatus",
+    "description" : "The status of the document reference.",
+    "systems" : ["http://hl7.org/fhir/document-reference-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.7"],
+    "sources" : ["2.16.840.1.113883.4.642.3.7"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-data-file.html" : "Stockholm Genomic Data File"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/document-relationship-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "DocumentRelationshipType",
+    "title" : "DocumentRelationshipType",
+    "description" : "The type of relationship between documents.",
+    "systems" : ["http://hl7.org/fhir/document-relationship-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.244"],
+    "sources" : ["2.16.840.1.113883.4.642.3.244"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-data-file.html" : "Stockholm Genomic Data File"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/formatcodes",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "DocumentReferenceFormatCodeSet",
+    "title" : "DocumentReference Format Code Set",
+    "description" : "The value set is defined to be the set of format codes defined by the IHE Technical Framework, and also including additional format codes defined by the    HL7. The value set is listed in HITSP C80 Table 2-153 Format Code Value Set Definition,    with additions published later by IHE as published    at http://wiki.ihe.net/index.php?title=IHE_Format_Codes   and with additions published later by HL7 as published at https://confluence.hl7.org/display/SD/Format+Codes+for+IHE+XDS.   This is the code specifying the technical format of the document. Along with the typeCode,    it should provide sufficient information to allow any potential document consumer to know    if it will be able to process the document. The code shall be sufficiently specific to    ensure processing/display by identifying a document encoding, structure and template. The actual list of codes here is incomplete",
+    "systems" : ["http://ihe.net/fhir/ValueSet/IHE.FormatCode.codesystem"],
+    "oids" : ["1.3.6.1.4.1.19376.1.2.7.1"],
+    "sources" : ["1.3.6.1.4.1.19376.1.2.7.1"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-data-file.html" : "Stockholm Genomic Data File"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/http-verb",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "HTTPVerb",
+    "title" : "HTTPVerb",
+    "description" : "HTTP verbs (in the HTTP command line). See [HTTP rfc](https://tools.ietf.org/html/rfc7231) for details.",
+    "systems" : ["http://hl7.org/fhir/http-verb"],
+    "oids" : ["2.16.840.1.113883.4.642.3.624"],
+    "sources" : ["2.16.840.1.113883.4.642.3.624"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-bundle.html" : "Stockholm Genomic Submission Bundle"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/identifier-type",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "Identifier Type Codes",
+    "title" : "IdentifierType",
+    "description" : "A coded type for an identifier that can be used to determine which identifier to use for a specific purpose.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0203"],
+    "oids" : ["2.16.840.1.113883.4.642.3.45"],
+    "sources" : ["2.16.840.1.113883.4.642.3.45"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-specimen.html" : "Stockholm Genomic Specimen",
+    "StructureDefinition-stockholm-genomic-study-analysis-procedure.html" : "Stockholm Genomic Study Analysis Procedure",
+    "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process",
+    "StructureDefinition-stockholm-genomic-patient.html" : "Stockholm Genomic Patient",
+    "StructureDefinition-stockholm-genomic-procedure-nucleic-acid-sequencing.html" : "Stockholm Nucleic Acid Sequencing",
+    "StructureDefinition-Stockholm-genomic-study-procedure.html" : "Stockholm Genomic Study",
+    "StructureDefinition-stockholm-genomic-procedure-library-preparation.html" : "Stockholm Genomic Library Preparation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/identifier-use",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "IdentifierUse",
+    "title" : "IdentifierUse",
+    "description" : "Identifies the purpose for this identifier, if known .",
+    "systems" : ["http://hl7.org/fhir/identifier-use"],
+    "oids" : ["2.16.840.1.113883.4.642.3.57"],
+    "sources" : ["2.16.840.1.113883.4.642.3.57"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-specimen.html" : "Stockholm Genomic Specimen",
+    "StructureDefinition-stockholm-genomic-study-analysis-procedure.html" : "Stockholm Genomic Study Analysis Procedure",
+    "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process",
+    "StructureDefinition-stockholm-genomic-patient.html" : "Stockholm Genomic Patient",
+    "StructureDefinition-stockholm-genomic-procedure-nucleic-acid-sequencing.html" : "Stockholm Nucleic Acid Sequencing",
+    "StructureDefinition-Stockholm-genomic-study-procedure.html" : "Stockholm Genomic Study",
+    "StructureDefinition-stockholm-genomic-procedure-library-preparation.html" : "Stockholm Genomic Library Preparation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/languages",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "CommonLanguages",
+    "title" : "Common Languages",
+    "description" : "This value set includes common codes from BCP-47 (http://tools.ietf.org/html/bcp47)",
+    "systems" : ["urn:ietf:bcp:47"],
+    "oids" : ["2.16.840.1.113883.4.642.3.20"],
+    "sources" : ["2.16.840.1.113883.4.642.3.20"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-specimen.html" : "Stockholm Genomic Specimen",
+    "StructureDefinition-stockholm-genomic-study-analysis-procedure.html" : "Stockholm Genomic Study Analysis Procedure",
+    "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process",
+    "StructureDefinition-stockholm-genomic-patient.html" : "Stockholm Genomic Patient",
+    "StructureDefinition-stockholm-genomic-procedure-nucleic-acid-sequencing.html" : "Stockholm Nucleic Acid Sequencing",
+    "StructureDefinition-Stockholm-genomic-study-procedure.html" : "Stockholm Genomic Study",
+    "StructureDefinition-stockholm-genomic-bundle.html" : "Stockholm Genomic Submission Bundle",
+    "StructureDefinition-stockholm-genomic-related-person.html" : "Stockholm Genomic Related Person",
+    "StructureDefinition-stockholm-genomic-data-file.html" : "Stockholm Genomic Data File",
+    "StructureDefinition-stockholm-genomic-procedure-library-preparation.html" : "Stockholm Genomic Library Preparation",
+    "StructureDefinition-stockholm-genomic-device.html" : "Stockholm Device"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/link-type",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "LinkType",
+    "title" : "LinkType",
+    "description" : "The type of link between this patient resource and another patient resource.",
+    "systems" : ["http://hl7.org/fhir/link-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.423"],
+    "sources" : ["2.16.840.1.113883.4.642.3.423"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-patient.html" : "Stockholm Genomic Patient"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/marital-status",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "Marital Status Codes",
+    "title" : "MaritalStatus",
+    "description" : "This value set defines the set of codes that can be used to indicate the marital status of a person.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-MaritalStatus",
+    "http://terminology.hl7.org/CodeSystem/v3-NullFlavor"],
+    "oids" : ["2.16.840.1.113883.4.642.3.29"],
+    "sources" : ["2.16.840.1.113883.4.642.3.29"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-patient.html" : "Stockholm Genomic Patient"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/mimetypes",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "Mime Types",
+    "title" : "MimeType",
+    "description" : "This value set includes all possible codes from BCP-13 (http://tools.ietf.org/html/bcp13)",
+    "systems" : ["urn:ietf:bcp:13"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1024"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1024"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-data-file.html" : "Stockholm Genomic Data File"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/patient-contactrelationship",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "PatientContactRelationship",
+    "title" : "Patient Contact Relationship ",
+    "description" : "The nature of the relationship between the patient and the contact person.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0131"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1130"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1130"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-patient.html" : "Stockholm Genomic Patient"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/performer-role",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedurePerformerRoleCodes",
+    "title" : "Procedure Performer Role Codes",
+    "description" : "This example value set defines the set of codes that can be used to indicate a role of a procedure performer.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.433"],
+    "sources" : ["2.16.840.1.113883.4.642.3.433"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-study-analysis-procedure.html" : "Stockholm Genomic Study Analysis Procedure",
+    "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process",
+    "StructureDefinition-stockholm-genomic-procedure-nucleic-acid-sequencing.html" : "Stockholm Nucleic Acid Sequencing",
+    "StructureDefinition-Stockholm-genomic-study-procedure.html" : "Stockholm Genomic Study",
+    "StructureDefinition-stockholm-genomic-procedure-library-preparation.html" : "Stockholm Genomic Library Preparation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/procedure-category",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedureCategoryCodes(SNOMEDCT)",
+    "title" : "Procedure Category Codes (SNOMED CT)",
+    "description" : "Procedure Category code: A selection of relevant SNOMED CT codes.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.430"],
+    "sources" : ["2.16.840.1.113883.4.642.3.430"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-study-analysis-procedure.html" : "Stockholm Genomic Study Analysis Procedure",
+    "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process",
+    "StructureDefinition-stockholm-genomic-procedure-nucleic-acid-sequencing.html" : "Stockholm Nucleic Acid Sequencing",
+    "StructureDefinition-Stockholm-genomic-study-procedure.html" : "Stockholm Genomic Study",
+    "StructureDefinition-stockholm-genomic-procedure-library-preparation.html" : "Stockholm Genomic Library Preparation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/procedure-code",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedureCodes(SNOMEDCT)",
+    "title" : "Procedure Codes (SNOMED CT)",
+    "description" : "Procedure Code: All SNOMED CT procedure codes.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.427"],
+    "sources" : ["2.16.840.1.113883.4.642.3.427"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-study-analysis-procedure.html" : "Stockholm Genomic Study Analysis Procedure",
+    "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process",
+    "StructureDefinition-stockholm-genomic-procedure-nucleic-acid-sequencing.html" : "Stockholm Nucleic Acid Sequencing",
+    "StructureDefinition-stockholm-genomic-procedure-library-preparation.html" : "Stockholm Genomic Library Preparation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/procedure-followup",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedureFollowUpCodes(SNOMEDCT)",
+    "title" : "Procedure Follow up Codes (SNOMED CT)",
+    "description" : "Procedure follow up codes: A selection of SNOMED CT codes relevant to procedure follow up.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.429"],
+    "sources" : ["2.16.840.1.113883.4.642.3.429"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-study-analysis-procedure.html" : "Stockholm Genomic Study Analysis Procedure",
+    "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process",
+    "StructureDefinition-stockholm-genomic-procedure-nucleic-acid-sequencing.html" : "Stockholm Nucleic Acid Sequencing",
+    "StructureDefinition-Stockholm-genomic-study-procedure.html" : "Stockholm Genomic Study",
+    "StructureDefinition-stockholm-genomic-procedure-library-preparation.html" : "Stockholm Genomic Library Preparation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/procedure-not-performed-reason",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "ProcedureNotPerformedReason(SNOMED-CT)",
+    "title" : "Procedure Not Performed Reason (SNOMED-CT)",
+    "description" : "Situation codes describing the reason that a procedure, which might otherwise be expected, was not performed, or a procedure that was started and was not completed. Consists of SNOMED CT codes, children of procedure contraindicated (183932001), procedure discontinued (416406003), procedure not done (416237000), procedure not indicated (428119001), procedure not offered (416064006), procedure not wanted (416432009), procedure refused (183944003), and procedure stopped (394908001).",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.431"],
+    "sources" : ["2.16.840.1.113883.4.642.3.431"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-study-analysis-procedure.html" : "Stockholm Genomic Study Analysis Procedure",
+    "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process",
+    "StructureDefinition-stockholm-genomic-procedure-nucleic-acid-sequencing.html" : "Stockholm Nucleic Acid Sequencing",
+    "StructureDefinition-Stockholm-genomic-study-procedure.html" : "Stockholm Genomic Study",
+    "StructureDefinition-stockholm-genomic-procedure-library-preparation.html" : "Stockholm Genomic Library Preparation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/procedure-outcome",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedureOutcomeCodes(SNOMEDCT)",
+    "title" : "Procedure Outcome Codes (SNOMED CT)",
+    "description" : "Procedure Outcome code: A selection of relevant SNOMED CT codes.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.428"],
+    "sources" : ["2.16.840.1.113883.4.642.3.428"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-study-analysis-procedure.html" : "Stockholm Genomic Study Analysis Procedure",
+    "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process",
+    "StructureDefinition-stockholm-genomic-procedure-nucleic-acid-sequencing.html" : "Stockholm Nucleic Acid Sequencing",
+    "StructureDefinition-Stockholm-genomic-study-procedure.html" : "Stockholm Genomic Study",
+    "StructureDefinition-stockholm-genomic-procedure-library-preparation.html" : "Stockholm Genomic Library Preparation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/procedure-reason",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedureReasonCodes",
+    "title" : "Procedure Reason Codes",
+    "description" : "This example value set defines the set of codes that can be used to indicate a reason for a procedure.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.432"],
+    "sources" : ["2.16.840.1.113883.4.642.3.432"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-study-analysis-procedure.html" : "Stockholm Genomic Study Analysis Procedure",
+    "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process",
+    "StructureDefinition-stockholm-genomic-procedure-nucleic-acid-sequencing.html" : "Stockholm Nucleic Acid Sequencing",
+    "StructureDefinition-Stockholm-genomic-study-procedure.html" : "Stockholm Genomic Study",
+    "StructureDefinition-stockholm-genomic-procedure-library-preparation.html" : "Stockholm Genomic Library Preparation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/relatedperson-relationshiptype",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "PatientRelationshipType",
+    "title" : "Patient relationship type",
+    "description" : "A set of codes that can be used to indicate the relationship between a Patient and a Related Person.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+    "http://terminology.hl7.org/CodeSystem/v2-0131"],
+    "oids" : ["2.16.840.1.113883.4.642.3.449"],
+    "sources" : ["2.16.840.1.113883.4.642.3.449"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-related-person.html" : "Stockholm Genomic Related Person"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/resource-types",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "ResourceType",
+    "title" : "ResourceType",
+    "description" : "One of the resource types defined as part of this version of FHIR.",
+    "systems" : ["http://hl7.org/fhir/resource-types"],
+    "oids" : ["2.16.840.1.113883.4.642.3.27"],
+    "sources" : ["2.16.840.1.113883.4.642.3.27"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-study-analysis-procedure.html" : "Stockholm Genomic Study Analysis Procedure",
+    "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process",
+    "StructureDefinition-stockholm-genomic-procedure-nucleic-acid-sequencing.html" : "Stockholm Nucleic Acid Sequencing",
+    "StructureDefinition-Stockholm-genomic-study-procedure.html" : "Stockholm Genomic Study",
+    "StructureDefinition-stockholm-genomic-data-file.html" : "Stockholm Genomic Data File",
+    "StructureDefinition-stockholm-genomic-procedure-library-preparation.html" : "Stockholm Genomic Library Preparation"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/search-entry-mode",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "SearchEntryMode",
+    "title" : "SearchEntryMode",
+    "description" : "Why an entry is in the result set - whether it's included as a match or because of an _include requirement, or to convey information or warning information about the search process.",
+    "systems" : ["http://hl7.org/fhir/search-entry-mode"],
+    "oids" : ["2.16.840.1.113883.4.642.3.622"],
+    "sources" : ["2.16.840.1.113883.4.642.3.622"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-bundle.html" : "Stockholm Genomic Submission Bundle"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/security-labels",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "All Security Labels",
+    "title" : "SecurityLabels",
+    "description" : "A single value set for all security labels defined by FHIR.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-ActReason",
+    "http://terminology.hl7.org/CodeSystem/v3-ActUSPrivacyLaw",
+    "http://terminology.hl7.org/CodeSystem/v3-ObservationValue",
+    "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+    "http://terminology.hl7.org/CodeSystem/v3-Confidentiality"],
+    "oids" : ["2.16.840.1.113883.4.642.3.47"],
+    "sources" : ["2.16.840.1.113883.4.642.3.47"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-data-file.html" : "Stockholm Genomic Data File"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/specimen-collection-method",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "FHIRSpecimenCollectionMethod",
+    "title" : "FHIR Specimen Collection Method",
+    "description" : " This example value set defines a set of codes that can be used to indicate the method by which a specimen was collected.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.468"],
+    "sources" : ["2.16.840.1.113883.4.642.3.468"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-specimen.html" : "Stockholm Genomic Specimen"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/specimen-container-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SpecimenContainerType",
+    "title" : "Specimen Container Type",
+    "description" : "Checks on the patient prior specimen collection. All SNOMED CT concepts descendants of 706041008 |Device for body fluid and tissue collection/transfer/processing (physical object)|",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.470"],
+    "sources" : ["2.16.840.1.113883.4.642.3.470"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-specimen.html" : "Stockholm Genomic Specimen"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/specimen-processing-procedure",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SpecimenProcessingProcedure",
+    "title" : "Specimen processing procedure",
+    "description" : "The technique that is used to perform the process or preserve the specimen.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0373"],
+    "oids" : ["2.16.840.1.113883.4.642.3.469"],
+    "sources" : ["2.16.840.1.113883.4.642.3.469"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-specimen.html" : "Stockholm Genomic Specimen"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/specimen-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SpecimenStatus",
+    "title" : "SpecimenStatus",
+    "description" : "Codes providing the status/availability of a specimen.",
+    "systems" : ["http://hl7.org/fhir/specimen-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.471"],
+    "sources" : ["2.16.840.1.113883.4.642.3.471"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-specimen.html" : "Stockholm Genomic Specimen"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/udi-entry-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "UDIEntryType",
+    "title" : "UDIEntryType",
+    "description" : "Codes to identify how UDI data was entered.",
+    "systems" : ["http://hl7.org/fhir/udi-entry-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.211"],
+    "sources" : ["2.16.840.1.113883.4.642.3.211"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-device.html" : "Stockholm Device"
+  },
+  {
+    "url" : "http://hl7.org/fhir/uv/genomics-reporting/ValueSet/genomic-study-data-format-vs",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "GenomicStudyDataFormatVS",
+    "title" : "Genomic Study Data Format ValueSet",
+    "description" : "Backport of http://hl7.org/fhir/ValueSet/genomicstudy-dataformat",
+    "systems" : ["http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs"],
+    "uses" : {
+    },
+    "ValueSet-stockholm-genomic-study-data-format-vs.html" : "Stockholm Genomic Study Data Format ValueSet"
+  },
+  {
+    "url" : "http://hl7.org/fhir/uv/genomics-reporting/ValueSet/hgnc-vs",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "HGNCVS",
+    "title" : "HUGO Gene Nomenclature Committee Gene Names (HGNC)",
+    "description" : "This value set includes all HGNC Codes, which includes multiple code systems. In this guide, Gene IDs from HGNC are used as CodeableConcepts, which must be sent with the HGNC gene ID including the prefix 'HGNC:' as the code and the HGNC 'gene symbol' as display. CAUTION: HGNC also indexes gene groups by numeric ID (without a prefix), and older systems may send HGNC gene IDs without the prefix, so care must be taken to confirm alignment. We have separately included the genegroup code system to draw attention to this ambiguity and potential error.",
+    "systems" : ["http://www.genenames.org/genegroup",
+    "http://www.genenames.org"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-study-analysis-procedure.html" : "Stockholm Genomic Study Analysis Procedure"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v2-0371",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "Hl7VSAdditivePreservative",
+    "title" : "hl7VS-additivePreservative",
+    "description" : "Concepts specifying any additive introduced to the specimen before or at the time of collection.  These additives may be introduced in order to preserve, maintain or enhance the particular nature or component of the specimen.  Used in Version 2 messaging in the SPM segment.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0371"],
+    "oids" : ["2.16.840.1.113883.21.245"],
+    "sources" : ["2.16.840.1.113883.21.245"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-specimen.html" : "Stockholm Genomic Specimen"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v2-0487",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "Hl7VSSpecimenType",
+    "title" : "hl7VS-specimenType",
+    "description" : "Concepts that describe the precise nature of an entity that may be used as the source material for an observation.  This is one of two code systems that are used instead of table 0070 (code system xxxx) which conflated specimen types and specimen collection methods.   Used in Version 2 messaging in the SPM segment.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0487"],
+    "oids" : ["2.16.840.1.113883.21.327"],
+    "sources" : ["2.16.840.1.113883.21.327"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-specimen.html" : "Stockholm Genomic Specimen"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v2-0493",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "Hl7VSSpecimenCondition",
+    "title" : "hl7VS-specimenCondition",
+    "description" : "Concepts of modes or states of being that describe the nature of a specimen.  Used in Version 2 messaging in the SPM segment.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0493"],
+    "oids" : ["2.16.840.1.113883.21.333"],
+    "sources" : ["2.16.840.1.113883.21.333"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-specimen.html" : "Stockholm Genomic Specimen"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v2-0916",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "Hl7VSRelevantClincialInformation",
+    "title" : "hl7VS-relevantClincialInformation",
+    "description" : "Value Set of codes that specify additional clinical information about the patient or specimen to report the supporting and/or suspected diagnosis and clinical findings on requests for interpreted diagnostic studies.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0916"],
+    "oids" : ["2.16.840.1.113883.21.440"],
+    "sources" : ["2.16.840.1.113883.21.440"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-specimen.html" : "Stockholm Genomic Specimen"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v3-ActCode",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "ActCode",
+    "title" : "v3 Code System ActCode",
+    "description" : "A code specifying the particular kind of Act that the Act-instance represents within its class.  Constraints:\r\nThe kind of Act (e.g. physical examination, serum potassium, inpatient encounter, charge financial transaction, etc.) is specified with a code from one of several, typically external, coding systems.  The coding system will depend on the class of Act, such as LOINC for observations, etc. Conceptually, the Act.code must be a specialization of the Act.classCode. This is why the structure of ActClass domain should be reflected in the superstructure of the ActCode domain and then individual codes or externally referenced vocabularies subordinated under these domains that reflect the ActClass structure. Act.classCode and Act.code are not modifiers of each other but the Act.code concept should really imply the Act.classCode concept. For a negative example, it is not appropriate to use an Act.code \"potassium\" together with and Act.classCode for \"laboratory observation\" to somehow mean \"potassium laboratory observation\" and then use the same Act.code for \"potassium\" together with Act.classCode for \"medication\" to mean \"substitution of potassium\". This mutually modifying use of Act.code and Act.classCode is not permitted.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-ActCode"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-data-file.html" : "Stockholm Genomic Data File"
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/Stockholm-genomic-study-type-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicStudyTypeVS",
+    "title" : "Stockholm Genomic Study Type ValueSet",
+    "description" : "Value set for genomic study types used in the Stockholm GDR implementation guide. Initial SNOMED CT bindings are included for common sequencing and genomics-analysis concepts and should be validated against the local SNOMED edition before production use.",
+    "systems" : ["https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-type-cs",
+    "http://snomed.info/sct"],
+    "uses" : {
+    },
+    "StructureDefinition-Stockholm-genomic-study-procedure.html" : "Stockholm Genomic Study"
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-analysis-focus",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicAnalysisFocusVS",
+    "title" : "Stockholm Genomic Analysis Focus",
+    "description" : "Biological target or scope of a genomic analysis.\r\nThe members are provisional and require review to confirm the intended\r\nscope of analysis focus.",
+    "systems" : ["https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs"]
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-analysis-method",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicAnalysisMethodVS",
+    "title" : "Stockholm Genomic Analysis Method",
+    "description" : "Techniques used to perform genomic analyses.\r\nThe concepts describe the analysis method, rather than the complete\r\nlaboratory procedure or its execution status.",
+    "systems" : ["https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs"]
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-device-status-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicDeviceStatusVS",
+    "title" : "Stockholm Allowed Device Statuses",
+    "description" : "Restricts Device.status to active or inactive.",
+    "systems" : ["http://hl7.org/fhir/device-status"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-device.html" : "Stockholm Device"
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-device-type-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicDeviceTypeVS",
+    "title" : "Stockholm Genomic Device Types",
+    "description" : "Allowed types of genomic devices at Stockholm.",
+    "systems" : ["https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-device-type-cs"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-device.html" : "Stockholm Device"
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-procedure-status-vs",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "StockholmGenomicProcedureStatusVS",
+    "title" : "Stockholm Genomic Procedure Status ValueSet",
+    "description" : "Begränsar status till endast 'completed' och 'in-progress' för Stockholm Genomic Procedure.",
+    "systems" : ["http://hl7.org/fhir/event-status"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-study-analysis-procedure.html" : "Stockholm Genomic Study Analysis Procedure",
+    "StructureDefinition-stockholm-genomic-procedure-laboratory-process.html" : "Stockholm Genomic ProcedureLaboratory Process",
+    "StructureDefinition-stockholm-genomic-procedure-nucleic-acid-sequencing.html" : "Stockholm Nucleic Acid Sequencing",
+    "StructureDefinition-Stockholm-genomic-study-procedure.html" : "Stockholm Genomic Study",
+    "StructureDefinition-stockholm-genomic-procedure-library-preparation.html" : "Stockholm Genomic Library Preparation"
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-read-type-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicNucleicAcidSequencingReadTypeVS",
+    "title" : "Stockholm Genomic Read Type ValueSet",
+    "description" : "Allowed read types for sequencing parameters.",
+    "systems" : ["https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-read-type-cs"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-nas-read-cycle.html" : "Stockholm Genomic Nucleic Acid Sequencing Extension Read Cycle"
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-specimen-source",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicSpecimenSourceVS",
+    "title" : "Stockholm Genomic Specimen Source",
+    "description" : "Original biological material from which the material used for genomic analysis was obtained. For example, DNA may be extracted from a peripheral blood specimen.",
+    "systems" : ["https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs"]
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-specimen-type",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicSpecimenTypeVS",
+    "title" : "Stockholm Genomic Specimen Type",
+    "description" : "Types of material used for genomic analysis. In this draft, the scope is extracted nucleic acid material.",
+    "systems" : ["https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs"]
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-study-data-format-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicStudyDataFormatVS",
+    "title" : "Stockholm Genomic Study Data Format ValueSet",
+    "description" : "Extends the HL7 genomics-reporting genomic-study-data-format value set with Stockholm-specific codes.",
+    "systems" : ["http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs",
+    "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs"],
+    "uses" : {
+    },
+    "StructureDefinition-stockholm-genomic-study-analysis-procedure.html" : "Stockholm Genomic Study Analysis Procedure",
+    "StructureDefinition-stockholm-genomic-analysis-extension-pedigree.html" : "Genomic Study Analysis Extension Pedigree"
+  }]
 }

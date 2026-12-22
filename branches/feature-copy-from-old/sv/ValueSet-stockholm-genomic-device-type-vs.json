@@ -1,0 +1,37 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "stockholm-genomic-device-type-vs",
+  "language" : "sv",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: ValueSet stockholm-genomic-device-type-vs</b></p><a name=\"stockholm-genomic-device-type-vs\"> </a><a name=\"hcstockholm-genomic-device-type-vs\"> </a><ul><li>Include alla koder som definieras i <a href=\"CodeSystem-stockholm-genomic-device-type-cs.html\"><code>https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-device-type-cs</code></a><span title=\"Versionen är inte uttryckligen angiven, vilket innebär att den är fast till den version som tillhandahålls i denna specifikation\"> version &#x1F4E6;0.1.0</span></li></ul></div>"
+  },
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-device-type-vs",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicDeviceTypeVS",
+  "title" : "Stockholm Genomic Device Types",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-22T11:24:06+00:00",
+  "publisher" : "Region Stockholm",
+  "contact" : [{
+    "name" : "Region Stockholm",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.regionstockholm.se"
+    }]
+  }],
+  "description" : "Allowed types of genomic devices at Stockholm.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "SE",
+      "display" : "Sweden"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-device-type-cs"
+    }]
+  }
+}

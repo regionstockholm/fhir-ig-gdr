@@ -1,0 +1,46 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "stockholm-genomic-analysis-focus",
+  "language" : "sv",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: ValueSet stockholm-genomic-analysis-focus</b></p><a name=\"stockholm-genomic-analysis-focus\"> </a><a name=\"hcstockholm-genomic-analysis-focus\"> </a><ul><li>Include dessa koder enligt definitionen i <a href=\"CodeSystem-stockholm-genomic-draft-cs.html\"><code>https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs</code></a><span title=\"Versionen är inte uttryckligen angiven, vilket innebär att den är fast till den version som tillhandahålls i denna specifikation\"> version &#x1F4E6;0.1.0</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Kod</b></td><td><b>Visning</b></td></tr><tr><td><a href=\"CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-germline-variation\">germline-variation</a></td><td/></tr><tr><td><a href=\"CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-somatic-variation\">somatic-variation</a></td><td/></tr><tr><td><a href=\"CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-metagenomic\">metagenomic</a></td><td/></tr></table></li></ul></div>"
+  },
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-analysis-focus",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicAnalysisFocusVS",
+  "title" : "Stockholm Genomic Analysis Focus",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-22T11:24:06+00:00",
+  "publisher" : "Region Stockholm",
+  "contact" : [{
+    "name" : "Region Stockholm",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.regionstockholm.se"
+    }]
+  }],
+  "description" : "Biological target or scope of a genomic analysis.\r\nThe members are provisional and require review to confirm the intended\r\nscope of analysis focus.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "SE",
+      "display" : "Sweden"
+    }]
+  }],
+  "compose" : {
+    "include" : [{
+      "system" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs",
+      "concept" : [{
+        "code" : "germline-variation"
+      },
+      {
+        "code" : "somatic-variation"
+      },
+      {
+        "code" : "metagenomic"
+      }]
+    }]
+  }
+}

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Specimen xmlns="http://hl7.org/fhir">
+  <id value="StockholmGenomicSpecimenExample"/>
+  <meta>
+    <profile value="https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-specimen"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: Specimen StockholmGenomicSpecimenExample</b></p><a name="StockholmGenomicSpecimenExample"> </a><a name="hcStockholmGenomicSpecimenExample"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-stockholm-genomic-specimen.html">Stockholm Genomic Specimen</a></p></div><p><b>identifier</b>: Placer Identifier/SPEC-1001, Filler Identifier/LAB-2001</p><p><b>subject</b>: <a href="Patient-StockholmGenomicPatientExample.html">Anonym patient Female, Födelsedatum: 1985-01-01 ( urn:oid:1.2.3.4.5#P-1001)</a></p></div>
+  </text>
+  <identifier>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="PLAC"/>
+        <display value="Placer Identifier"/>
+      </coding>
+    </type>
+    <system value="urn:oid:1.2.3.4.6"/>
+    <value value="SPEC-1001"/>
+  </identifier>
+  <identifier>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="FILL"/>
+        <display value="Filler Identifier"/>
+      </coding>
+    </type>
+    <system value="urn:oid:1.2.3.4.6"/>
+    <value value="LAB-2001"/>
+  </identifier>
+  <subject>
+    <reference value="Patient/StockholmGenomicPatientExample"/>
+  </subject>
+</Specimen>

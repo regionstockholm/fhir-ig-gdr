@@ -1,0 +1,33 @@
+{
+  "resourceType" : "Device",
+  "id" : "NanoporeSequencingPlatform-Example",
+  "meta" : {
+    "profile" : ["https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-device"]
+  },
+  "language" : "sv",
+  "text" : {
+    "status" : "extensions",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: Device NanoporeSequencingPlatform-Example</b></p><a name=\"NanoporeSequencingPlatform-Example\"> </a><a name=\"hcNanoporeSequencingPlatform-Example\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-stockholm-genomic-device.html\">Stockholm Device</a></p></div><p><b>Stockholm Genomic Extension Device Documentation</b>: urn:placeholder:device-documentation:nanopore-platform</p><p><b>status</b>: Active</p><p><b>manufacturer</b>: Oxford Nanopore Technologies</p><p><b>serialNumber</b>: ONT-GRIDION-012345</p><h3>DeviceNames</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Name</b></td><td><b>Type</b></td></tr><tr><td style=\"display: none\">*</td><td>GridION Mk1</td><td>Model name</td></tr></table><p><b>type</b>: <span title=\"Koder:{https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-device-type-cs sequencing-platform}\">Gene sequencing platform</span></p><h3>Versions</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Value</b></td></tr><tr><td style=\"display: none\">*</td><td>Instrument software v23.05.6</td></tr></table></div>"
+  },
+  "extension" : [{
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-extension-device-documentation",
+    "valueUri" : "urn:placeholder:device-documentation:nanopore-platform"
+  }],
+  "status" : "active",
+  "manufacturer" : "Oxford Nanopore Technologies",
+  "serialNumber" : "ONT-GRIDION-012345",
+  "deviceName" : [{
+    "name" : "GridION Mk1",
+    "type" : "model-name"
+  }],
+  "type" : {
+    "coding" : [{
+      "system" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-device-type-cs",
+      "code" : "sequencing-platform",
+      "display" : "Gene sequencing platform"
+    }]
+  },
+  "version" : [{
+    "value" : "Instrument software v23.05.6"
+  }]
+}

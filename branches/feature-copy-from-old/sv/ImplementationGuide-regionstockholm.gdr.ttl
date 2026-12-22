@@ -18,7 +18,7 @@
   fhir:ImplementationGuide.name [ fhir:value "RegionStockholmGDR"] ;
   fhir:ImplementationGuide.title [ fhir:value "Region Stockholm Genomic Data Repository FHIR Implementation Guide"] ;
   fhir:ImplementationGuide.status [ fhir:value "draft"] ;
-  fhir:ImplementationGuide.date [ fhir:value "2026-12-22T08:29:07+00:00"^^xsd:dateTime] ;
+  fhir:ImplementationGuide.date [ fhir:value "2026-12-22T11:24:06+00:00"^^xsd:dateTime] ;
   fhir:ImplementationGuide.publisher [ fhir:value "Region Stockholm"] ;
   fhir:ImplementationGuide.contact [
      fhir:index -1 ;
@@ -73,6 +73,24 @@
      ] ;
      fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.uv.extensions.r4" ] ;
      fhir:ImplementationGuide.dependsOn.version [ fhir:value "5.4.1" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Element.id [ fhir:value "hl7_fhir_us_core" ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "http://hl7.org/fhir/us/core/ImplementationGuide/hl7.fhir.us.core" ;
+       fhir:link <http://hl7.org/fhir/us/core/ImplementationGuide/hl7.fhir.us.core>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.us.core" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "9.0.0" ]
+  ], [
+     fhir:index -1 ;
+     fhir:Element.id [ fhir:value "hl7_fhir_uv_genomics_reporting" ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "http://hl7.org/fhir/uv/genomics-reporting/ImplementationGuide/hl7.fhir.uv.genomics-reporting" ;
+       fhir:link <http://hl7.org/fhir/uv/genomics-reporting/ImplementationGuide/hl7.fhir.uv.genomics-reporting>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.uv.genomics-reporting" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "3.0.0" ]
   ] ;
   fhir:ImplementationGuide.definition [
      fhir:Element.extension [
@@ -439,6 +457,799 @@
          fhir:Extension.valueString [ fhir:value "true" ]
        ] ;
        fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
+     ] ;
+     fhir:ImplementationGuide.definition.resource [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Device" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Device/BioinformaticsPipelineDevice-Example> ;
+         fhir:Reference.reference [ fhir:value "Device/BioinformaticsPipelineDevice-Example" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Bioinformatic pipeline device - example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example Device instance representing a bioinformatic analysis pipeline used for genomic variant calling." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-device" ;
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-device>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CapabilityStatement" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/CapabilityStatement/GDRCapabilityStatement> ;
+         fhir:Reference.reference [ fhir:value "CapabilityStatement/GDRCapabilityStatement" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "GDR Capability Statement" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Server capability statement for the Stockholm Genomic Data Repository (GDR)." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-analysis-extension-pedigree> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-analysis-extension-pedigree" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Genomic Study Analysis Extension Pedigree" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Genomic Study Analysis Extension Pedigree" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Device" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Device/NanoporeSequencingPlatform-Example> ;
+         fhir:Reference.reference [ fhir:value "Device/NanoporeSequencingPlatform-Example" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Nanopore sequencing platform - example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example Device instance representing a nanopore-based gene sequencing platform used for genomic analysis in a clinical setting." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-device" ;
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-device>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-device-status-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/stockholm-genomic-device-status-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Allowed Device Statuses" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Restricts Device.status to active or inactive." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-device> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-device" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Device" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Profile for devices and software systems used in genomic workflows, including sequencing platforms and bioinformatics pipelines referenced by procedures and analyses." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-analysis-focus> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/stockholm-genomic-analysis-focus" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Analysis Focus" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Biological target or scope of a genomic analysis.\r\nThe members are provisional and require review to confirm the intended\r\nscope of analysis focus." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-analysis-method> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/stockholm-genomic-analysis-method" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Analysis Method" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Techniques used to perform genomic analyses.\r\nThe concepts describe the analysis method, rather than the complete\r\nlaboratory procedure or its execution status." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-data-file> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-data-file" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Data File" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Profile for metadata and links to genomic data files included in a case. This resource is referenced from sequencing and analysis workflows to connect produced or consumed files to the clinical context." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "DocumentReference" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/DocumentReference/StockholmGenomicDataFileExample> ;
+         fhir:Reference.reference [ fhir:value "DocumentReference/StockholmGenomicDataFileExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Data File example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example data file for genomic study outputs." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-data-file" ;
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-data-file>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-datafile-extension-specimen> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-datafile-extension-specimen" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Data File Extension Specimen" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Extension that links a genomic data file to the specimen it is associated with." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-device-type-cs> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/stockholm-genomic-device-type-cs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Device Type CodeSystem" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Custom code system representing genomic device types from the mindmap." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-device-type-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/stockholm-genomic-device-type-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Device Types" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Allowed types of genomic devices at Stockholm." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/stockholm-genomic-draft-cs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Draft Code System" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Provisional codes used by draft genomic value sets. The codes and their intended meanings require terminology review before use." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-extension-device-documentation> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-extension-device-documentation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Extension Device Documentation" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Extension that links device documentation such as manuals or URLs to a device." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-extension-specimen> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-extension-specimen" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Extension Specimen" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Extension that references the specimen associated with a genomic document reference." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Procedure" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Procedure/StockholmGenomicProcedureLaboratoryProcessExample> ;
+         fhir:Reference.reference [ fhir:value "Procedure/StockholmGenomicProcedureLaboratoryProcessExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Laboratory Process example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example laboratory process procedure." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-laboratory-process" ;
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-laboratory-process>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-library-preparation> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-procedure-library-preparation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Library Preparation" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Procedure profile for library preparation performed as part of genomic laboratory workflow. It captures preparation details and links to specimen and devices used in this step." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Procedure" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Procedure/StockholmGenomicProcedureLibraryPreparationExample> ;
+         fhir:Reference.reference [ fhir:value "Procedure/StockholmGenomicProcedureLibraryPreparationExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Library Preparation example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example library preparation procedure." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-library-preparation" ;
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-library-preparation>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-library-preparation-extension-panel-name> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-library-preparation-extension-panel-name" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Library Preparation Extension Panel Name" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Extension that captures the panel name used during library preparation." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-nas-number-of-reads> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-nas-number-of-reads" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Nucleic Acid Sequencing Extension Number of Reads" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Extension that captures the number of reads generated by nucleic acid sequencing." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-nas-read-cycle> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-nas-read-cycle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Nucleic Acid Sequencing Extension Read Cycle" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Complex extension for read cycle and read type in nucleic acid sequencing." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-patient> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Patient" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Minimal Patient profile for genomic studies. Exposes only the key elements required: identifier, gender, birthDate and deceased." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Patient/StockholmGenomicPatientExample> ;
+         fhir:Reference.reference [ fhir:value "Patient/StockholmGenomicPatientExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Patient example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example patient for genomic study profiles." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-patient" ;
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-patient>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-extension-laboratory-process> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-procedure-extension-laboratory-process" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Procedure Extension Laboratory Process" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Extension that references the laboratory process associated with a genomic procedure." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/StockholmGenomicProcedureExtensionLibraryPreparation> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/StockholmGenomicProcedureExtensionLibraryPreparation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Procedure Extension Library Preparation" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Extension that references the library preparation activity associated with a genomic procedure." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-extension-nucleic-acid-sequencing> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-procedure-extension-nucleic-acid-sequencing" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Procedure Extension Nucleic Acid Sequencing" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Extension that references the nucleic acid sequencing activity associated with a genomic procedure." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-extension-focus> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-procedure-extension-focus" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Procedure Focus Extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Extension that identifies the specimen that is the focus of a genomic procedure." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-nucleic-acid-sequencing-extension-result> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-nucleic-acid-sequencing-extension-result" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Procedure Nucleic Acid Sequencing Result" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Extension" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-procedure-status-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/stockholm-genomic-procedure-status-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Procedure Status ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Begränsar status till endast 'completed' och 'in-progress' för Stockholm Genomic Procedure." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-laboratory-process> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-procedure-laboratory-process" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic ProcedureLaboratory Process" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Represents the laboratory phase of a genomic case and ties together library preparation and nucleic acid sequencing for a specimen. A single genomic study can include multiple laboratory process instances." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-read-type-cs> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/stockholm-genomic-read-type-cs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Read Type CodeSystem" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Read type used in nucleic acid sequencing quality parameters." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-read-type-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/stockholm-genomic-read-type-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Read Type ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Allowed read types for sequencing parameters." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-related-person> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-related-person" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Related Person" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "The related person profile is used to represent the relationship between the proband and another biological relative. The profile is linked from Patient.link on the proband patient record, and the RelatedPerson resource itself points back to the patient and describes the relationship to the other person." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "RelatedPerson" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/RelatedPerson/StockholmGenomicRelatedPersonExample> ;
+         fhir:Reference.reference [ fhir:value "RelatedPerson/StockholmGenomicRelatedPersonExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Related Person example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example related person for genomic study workflows." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-related-person" ;
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-related-person>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-specimen> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-specimen" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Specimen" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Profile to store the data about the specimen used in the genomic study. It is also used to relate both procedures and result files to a certain specimen." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Specimen" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Specimen/StockholmGenomicSpecimenExample> ;
+         fhir:Reference.reference [ fhir:value "Specimen/StockholmGenomicSpecimenExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Specimen example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example specimen used in a genomic study." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-specimen" ;
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-specimen>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-specimen-extension-source> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-specimen-extension-source" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Specimen Extension Source" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Identifies the source or type of specimen used in Stockholm genomic workflows." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-specimen-extension-tumour-specimen> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-specimen-extension-tumour-specimen" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Specimen Extension Tumour Specimen" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Indicates whether the specimen is tumour or non-tumour." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-specimen-source> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/stockholm-genomic-specimen-source" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Specimen Source" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Original biological material from which the material used for genomic analysis was obtained. For example, DNA may be extracted from a peripheral blood specimen." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-specimen-type> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/stockholm-genomic-specimen-type" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Specimen Type" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Types of material used for genomic analysis. In this draft, the scope is extracted nucleic acid material." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/Stockholm-genomic-study-procedure> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/Stockholm-genomic-study-procedure" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Study" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Core GenomicStudy profile that represents a genomic case and connects patient, laboratory process steps, and analysis phase into one coherent clinical context." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Procedure" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Procedure/StockholmGenomicStudyAnalysisProcedureExample> ;
+         fhir:Reference.reference [ fhir:value "Procedure/StockholmGenomicStudyAnalysisProcedureExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Study Analysis example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example study analysis procedure." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-study-analysis-procedure" ;
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-study-analysis-procedure>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-study-analysis-extension-analysis-pipeline> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-study-analysis-extension-analysis-pipeline" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Study Analysis Extension Analysis Pipeline" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Extension to reference the analysis pipeline device used in a genomic study analysis." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-study-analysis-procedure> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-study-analysis-procedure" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Study Analysis Procedure" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "GenomicStudyAnalysis profile that captures the analysis phase of a genomic case, including input files, output files, tools, and optional pedigree/region context." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/stockholm-genomic-study-data-format-cs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Study Data Format Code System" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Local Stockholm-specific genomic study data format codes." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-study-data-format-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/stockholm-genomic-study-data-format-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Study Data Format ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Extends the HL7 genomics-reporting genomic-study-data-format value set with Stockholm-specific codes." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Procedure" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Procedure/StockholmGenomicStudyProcedureExample> ;
+         fhir:Reference.reference [ fhir:value "Procedure/StockholmGenomicStudyProcedureExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Study example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example genomic study procedure." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/Stockholm-genomic-study-procedure" ;
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/Stockholm-genomic-study-procedure>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-type-cs> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/stockholm-genomic-study-type-cs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Study Type CodeSystem" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Local Stockholm-specific genomic study type codes." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/Stockholm-genomic-study-type-vs> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/Stockholm-genomic-study-type-vs" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Study Type ValueSet" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Value set for genomic study types used in the Stockholm GDR implementation guide. Initial SNOMED CT bindings are included for common sequencing and genomics-analysis concepts and should be validated against the local SNOMED edition before production use." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-bundle> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Submission Bundle" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Transaction bundle used to submit a coherent genomic case to GDR in a single atomic request. Each entry represents one resource in the same genomic case, and internal references are established using temporary fullUrl values (for example urn:uuid:...) before the server assigns final resource IDs. The bundle is processed as a single atomic transaction, so all included resources are created or updated together according to the per-entry request.method and request.url." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Bundle/StockholmGenomicBundleExample> ;
+         fhir:Reference.reference [ fhir:value "Bundle/StockholmGenomicBundleExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Genomic Submission Bundle example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example transaction bundle for submitting a genomic case to GDR." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-bundle" ;
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-bundle>
+       ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-nucleic-acid-sequencing> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/stockholm-genomic-procedure-nucleic-acid-sequencing" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Nucleic Acid Sequencing" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Procedure profile for nucleic acid sequencing performed within the laboratory process of a genomic case, including platform/tool traceability and produced result file links." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index -1 ;
+       fhir:Element.extension [
+         fhir:index -1 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Procedure" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Procedure/StockholmGenomicProcedureNucleicAcidSequencingExample> ;
+         fhir:Reference.reference [ fhir:value "Procedure/StockholmGenomicProcedureNucleicAcidSequencingExample" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Stockholm Nucleic Acid Sequencing example" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Example nucleic acid sequencing procedure." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-nucleic-acid-sequencing" ;
+         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-nucleic-acid-sequencing>
+       ]
      ] ;
      fhir:ImplementationGuide.definition.page [
        fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "toc.html" ] ;

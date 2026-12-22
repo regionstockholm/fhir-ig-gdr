@@ -1,0 +1,489 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sct: <http://snomed.info/id/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pub.regionstockholm.se/fhir/implementationguide/gdr/Bundle/StockholmGenomicBundleExample> a fhir:Bundle ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "StockholmGenomicBundleExample"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-bundle" ;
+       fhir:index 0 ;
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-bundle>
+     ]
+  ] ;
+  fhir:Bundle.type [ fhir:value "transaction"] ;
+  fhir:Bundle.entry [
+     fhir:index 0 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "https://example.org/fhir/Patient/StockholmGenomicPatientExample" ] ;
+     fhir:Bundle.entry.resource <https://example.org/fhir/Patient/StockholmGenomicPatientExample> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Patient" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "https://example.org/fhir/Specimen/StockholmGenomicSpecimenExample" ] ;
+     fhir:Bundle.entry.resource <https://example.org/fhir/Specimen/StockholmGenomicSpecimenExample> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Specimen" ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "https://example.org/fhir/Procedure/StockholmGenomicStudyProcedureExample" ] ;
+     fhir:Bundle.entry.resource <https://example.org/fhir/Procedure/StockholmGenomicStudyProcedureExample> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Procedure" ]
+     ]
+  ], [
+     fhir:index 3 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "https://example.org/fhir/Procedure/StockholmGenomicProcedureLaboratoryProcessExample" ] ;
+     fhir:Bundle.entry.resource <https://example.org/fhir/Procedure/StockholmGenomicProcedureLaboratoryProcessExample> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Procedure" ]
+     ]
+  ], [
+     fhir:index 4 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "https://example.org/fhir/Procedure/StockholmGenomicProcedureLibraryPreparationExample" ] ;
+     fhir:Bundle.entry.resource <https://example.org/fhir/Procedure/StockholmGenomicProcedureLibraryPreparationExample> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Procedure" ]
+     ]
+  ], [
+     fhir:index 5 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "https://example.org/fhir/Procedure/StockholmGenomicProcedureNucleicAcidSequencingExample" ] ;
+     fhir:Bundle.entry.resource <https://example.org/fhir/Procedure/StockholmGenomicProcedureNucleicAcidSequencingExample> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Procedure" ]
+     ]
+  ], [
+     fhir:index 6 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "https://example.org/fhir/Procedure/StockholmGenomicStudyAnalysisProcedureExample" ] ;
+     fhir:Bundle.entry.resource <https://example.org/fhir/Procedure/StockholmGenomicStudyAnalysisProcedureExample> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "Procedure" ]
+     ]
+  ], [
+     fhir:index 7 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "https://example.org/fhir/DocumentReference/StockholmGenomicDataFileExample" ] ;
+     fhir:Bundle.entry.resource <https://example.org/fhir/DocumentReference/StockholmGenomicDataFileExample> ;
+     fhir:Bundle.entry.request [
+       fhir:Bundle.entry.request.method [ fhir:value "POST" ] ;
+       fhir:Bundle.entry.request.url [ fhir:value "DocumentReference" ]
+     ]
+  ] .
+
+<https://example.org/fhir/Patient/StockholmGenomicPatientExample> a fhir:Patient ;
+  fhir:Resource.id [ fhir:value "StockholmGenomicPatientExample"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-patient" ;
+       fhir:index 0 ;
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-patient>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Patient_StockholmGenomicPatientExample\"> </a><p class=\"res-header-id\"><b>Genererad berättande text: Patient StockholmGenomicPatientExample</b></p><a name=\"StockholmGenomicPatientExample\"> </a><a name=\"hcStockholmGenomicPatientExample\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-stockholm-genomic-patient.html\">Stockholm Genomic Patient</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Anonym patient Female, Födelsedatum: 1985-01-01 ( urn:oid:1.2.3.4.5#P-1001)</p><hr/></div>"
+  ] ;
+  fhir:Patient.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "urn:oid:1.2.3.4.5" ] ;
+     fhir:Identifier.value [ fhir:value "P-1001" ]
+  ] ;
+  fhir:Patient.gender [ fhir:value "female"] ;
+  fhir:Patient.birthDate [ fhir:value "1985-01-01"^^xsd:date] .
+
+<https://example.org/fhir/Specimen/StockholmGenomicSpecimenExample> a fhir:Specimen ;
+  fhir:Resource.id [ fhir:value "StockholmGenomicSpecimenExample"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-specimen" ;
+       fhir:index 0 ;
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-specimen>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Specimen_StockholmGenomicSpecimenExample\"> </a><p class=\"res-header-id\"><b>Genererad berättande text: Specimen StockholmGenomicSpecimenExample</b></p><a name=\"StockholmGenomicSpecimenExample\"> </a><a name=\"hcStockholmGenomicSpecimenExample\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-stockholm-genomic-specimen.html\">Stockholm Genomic Specimen</a></p></div><p><b>identifier</b>: Placer Identifier/SPEC-1001, Filler Identifier/LAB-2001</p><p><b>subject</b>: <a href=\"Patient-StockholmGenomicPatientExample.html\">Anonym patient Female, Födelsedatum: 1985-01-01 ( urn:oid:1.2.3.4.5#P-1001)</a></p></div>"
+  ] ;
+  fhir:Specimen.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "PLAC" ] ;
+         fhir:Coding.display [ fhir:value "Placer Identifier" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "urn:oid:1.2.3.4.6" ] ;
+     fhir:Identifier.value [ fhir:value "SPEC-1001" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "FILL" ] ;
+         fhir:Coding.display [ fhir:value "Filler Identifier" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "urn:oid:1.2.3.4.6" ] ;
+     fhir:Identifier.value [ fhir:value "LAB-2001" ]
+  ] ;
+  fhir:Specimen.subject [
+     fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Patient/StockholmGenomicPatientExample> ;
+     fhir:Reference.reference [ fhir:value "Patient/StockholmGenomicPatientExample" ]
+  ] .
+
+<https://example.org/fhir/Procedure/StockholmGenomicStudyProcedureExample> a fhir:Procedure ;
+  fhir:Resource.id [ fhir:value "StockholmGenomicStudyProcedureExample"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/Stockholm-genomic-study-procedure" ;
+       fhir:index 0 ;
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/Stockholm-genomic-study-procedure>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Procedure_StockholmGenomicStudyProcedureExample\"> </a><p class=\"res-header-id\"><b>Genererad berättande text: Procedure StockholmGenomicStudyProcedureExample</b></p><a name=\"StockholmGenomicStudyProcedureExample\"> </a><a name=\"hcStockholmGenomicStudyProcedureExample\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-Stockholm-genomic-study-procedure.html\">Stockholm Genomic Study</a></p></div><p><b>Stockholm Genomic Procedure Extension Laboratory Process</b>: <a href=\"Procedure-StockholmGenomicProcedureLaboratoryProcessExample.html\">Procedure Laboratory procedure (procedure)</a></p><p><b>identifier</b>: <code>https://example.org/fhir/NamingSystem/laboratory-case</code>/CASE-1001</p><p><b>status</b>: Completed</p><p><b>category</b>: <span title=\"Koder:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>code</b>: <span title=\"Koder:{https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-type-cs wgs}\">Whole Genome Sequencing</span></p><p><b>subject</b>: <a href=\"Patient-StockholmGenomicPatientExample.html\">Anonym patient Female, Födelsedatum: 1985-01-01 ( urn:oid:1.2.3.4.5#P-1001)</a></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-extension-laboratory-process" ] ;
+     fhir:Extension.valueReference [
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Procedure/StockholmGenomicProcedureLaboratoryProcessExample> ;
+       fhir:Reference.reference [ fhir:value "Procedure/StockholmGenomicProcedureLaboratoryProcessExample" ]
+     ]
+  ] ;
+  fhir:Procedure.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "https://example.org/fhir/NamingSystem/laboratory-case" ] ;
+     fhir:Identifier.value [ fhir:value "CASE-1001" ]
+  ] ;
+  fhir:Procedure.status [ fhir:value "completed"] ;
+  fhir:Procedure.category [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/observation-category" ] ;
+       fhir:Coding.code [ fhir:value "laboratory" ]
+     ]
+  ] ;
+  fhir:Procedure.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-type-cs" ] ;
+       fhir:Coding.code [ fhir:value "wgs" ] ;
+       fhir:Coding.display [ fhir:value "Whole Genome Sequencing" ]
+     ]
+  ] ;
+  fhir:Procedure.subject [
+     fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Patient/StockholmGenomicPatientExample> ;
+     fhir:Reference.reference [ fhir:value "Patient/StockholmGenomicPatientExample" ]
+  ] .
+
+<https://example.org/fhir/Procedure/StockholmGenomicProcedureLaboratoryProcessExample> a fhir:Procedure ;
+  fhir:Resource.id [ fhir:value "StockholmGenomicProcedureLaboratoryProcessExample"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-laboratory-process" ;
+       fhir:index 0 ;
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-laboratory-process>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Procedure_StockholmGenomicProcedureLaboratoryProcessExample\"> </a><p class=\"res-header-id\"><b>Genererad berättande text: Procedure StockholmGenomicProcedureLaboratoryProcessExample</b></p><a name=\"StockholmGenomicProcedureLaboratoryProcessExample\"> </a><a name=\"hcStockholmGenomicProcedureLaboratoryProcessExample\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-stockholm-genomic-procedure-laboratory-process.html\">Stockholm Genomic ProcedureLaboratory Process</a></p></div><p><b>Stockholm Genomic Procedure Extension Library Preparation</b>: <a href=\"Procedure-StockholmGenomicProcedureLibraryPreparationExample.html\">Procedure Specimen preparation (procedure)</a></p><p><b>Stockholm Genomic Procedure Extension Nucleic Acid Sequencing</b>: <a href=\"Procedure-StockholmGenomicProcedureNucleicAcidSequencingExample.html\">Procedure: extension = -&gt;DocumentReference: status = current,100000,,-&gt;Specimen: identifier = Placer Identifier: SPEC-1001,Filler Identifier: LAB-2001; status = completed; category = Nucleic acid sequencing (procedure)</a></p><p><b>Stockholm Genomic Procedure Focus Extension</b>: <a href=\"Specimen-StockholmGenomicSpecimenExample.html\">Specimen: identifier = Placer Identifier: SPEC-1001,Filler Identifier: LAB-2001</a></p><p><b>status</b>: Completed</p><p><b>code</b>: <span title=\"Koder:{http://snomed.info/sct 108252007}\">Laboratory procedure (procedure)</span></p><p><b>subject</b>: <a href=\"Patient-StockholmGenomicPatientExample.html\">Anonym patient Female, Födelsedatum: 1985-01-01 ( urn:oid:1.2.3.4.5#P-1001)</a></p><h3>Performers</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Actor</b></td><td><b>OnBehalfOf</b></td></tr><tr><td style=\"display: none\">*</td><td>Identifier: <code>https://example.org/fhir/NamingSystem/organization</code>/example-laboratory</td><td>Identifier: <code>https://example.org/fhir/NamingSystem/organization</code>/example-requester</td></tr></table></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/StockholmGenomicProcedureExtensionLibraryPreparation" ] ;
+     fhir:Extension.valueReference [
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Procedure/StockholmGenomicProcedureLibraryPreparationExample> ;
+       fhir:Reference.reference [ fhir:value "Procedure/StockholmGenomicProcedureLibraryPreparationExample" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:Extension.url [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-extension-nucleic-acid-sequencing" ] ;
+     fhir:Extension.valueReference [
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Procedure/StockholmGenomicProcedureNucleicAcidSequencingExample> ;
+       fhir:Reference.reference [ fhir:value "Procedure/StockholmGenomicProcedureNucleicAcidSequencingExample" ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:Extension.url [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-extension-focus" ] ;
+     fhir:Extension.valueReference [
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Specimen/StockholmGenomicSpecimenExample> ;
+       fhir:Reference.reference [ fhir:value "Specimen/StockholmGenomicSpecimenExample" ]
+     ]
+  ] ;
+  fhir:Procedure.status [ fhir:value "completed"] ;
+  fhir:Procedure.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       a sct:108252007 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "108252007" ] ;
+       fhir:Coding.display [ fhir:value "Laboratory procedure (procedure)" ]
+     ]
+  ] ;
+  fhir:Procedure.subject [
+     fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Patient/StockholmGenomicPatientExample> ;
+     fhir:Reference.reference [ fhir:value "Patient/StockholmGenomicPatientExample" ]
+  ] ;
+  fhir:Procedure.performer [
+     fhir:index 0 ;
+     fhir:Procedure.performer.actor [
+       fhir:Reference.type [ fhir:value "Organization" ] ;
+       fhir:Reference.identifier [
+         fhir:Identifier.system [ fhir:value "https://example.org/fhir/NamingSystem/organization" ] ;
+         fhir:Identifier.value [ fhir:value "example-laboratory" ]
+       ]
+     ] ;
+     fhir:Procedure.performer.onBehalfOf [
+       fhir:Reference.type [ fhir:value "Organization" ] ;
+       fhir:Reference.identifier [
+         fhir:Identifier.system [ fhir:value "https://example.org/fhir/NamingSystem/organization" ] ;
+         fhir:Identifier.value [ fhir:value "example-requester" ]
+       ]
+     ]
+  ] .
+
+<https://example.org/fhir/Procedure/StockholmGenomicProcedureLibraryPreparationExample> a fhir:Procedure ;
+  fhir:Resource.id [ fhir:value "StockholmGenomicProcedureLibraryPreparationExample"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-library-preparation" ;
+       fhir:index 0 ;
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-library-preparation>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Procedure_StockholmGenomicProcedureLibraryPreparationExample\"> </a><p class=\"res-header-id\"><b>Genererad berättande text: Procedure StockholmGenomicProcedureLibraryPreparationExample</b></p><a name=\"StockholmGenomicProcedureLibraryPreparationExample\"> </a><a name=\"hcStockholmGenomicProcedureLibraryPreparationExample\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-stockholm-genomic-procedure-library-preparation.html\">Stockholm Genomic Library Preparation</a></p></div><p><b>Stockholm Genomic Library Preparation Extension Panel Name</b>: Test panel</p><p><b>Stockholm Genomic Procedure Focus Extension</b>: <a href=\"Specimen-StockholmGenomicSpecimenExample.html\">Specimen: identifier = Placer Identifier: SPEC-1001,Filler Identifier: LAB-2001</a></p><p><b>partOf</b>: <a href=\"Procedure-StockholmGenomicProcedureLaboratoryProcessExample.html\">Procedure Laboratory procedure (procedure)</a></p><p><b>status</b>: Completed</p><p><b>code</b>: <span title=\"Koder:{http://snomed.info/sct 56245008}\">Specimen preparation (procedure)</span></p><p><b>subject</b>: <a href=\"Patient-StockholmGenomicPatientExample.html\">Anonym patient Female, Födelsedatum: 1985-01-01 ( urn:oid:1.2.3.4.5#P-1001)</a></p><h3>Performers</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Actor</b></td><td><b>OnBehalfOf</b></td></tr><tr><td style=\"display: none\">*</td><td>Identifier: <code>https://example.org/fhir/NamingSystem/organization</code>/example-laboratory</td><td>Identifier: <code>https://example.org/fhir/NamingSystem/organization</code>/example-requester</td></tr></table><p><b>usedReference</b>: <a href=\"Device-BioinformaticsPipelineDevice-Example.html\">Device: extension = urn:placeholder:device-documentation:bioinformatics-pipeline; identifier = UUID:1b6b25f0-1a1f-4b66-9c3e-9df2a9c6d0a1; status = active; manufacturer = Laboratory - Bioinformatics; serialNumber = BIOINF-PIPELINE-0001; type = Bioinformatic pipeline</a></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-library-preparation-extension-panel-name" ] ;
+     fhir:Extension.valueString [ fhir:value "Test panel" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Extension.url [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-extension-focus" ] ;
+     fhir:Extension.valueReference [
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Specimen/StockholmGenomicSpecimenExample> ;
+       fhir:Reference.reference [ fhir:value "Specimen/StockholmGenomicSpecimenExample" ]
+     ]
+  ] ;
+  fhir:Procedure.partOf [
+     fhir:index 0 ;
+     fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Procedure/StockholmGenomicProcedureLaboratoryProcessExample> ;
+     fhir:Reference.reference [ fhir:value "Procedure/StockholmGenomicProcedureLaboratoryProcessExample" ]
+  ] ;
+  fhir:Procedure.status [ fhir:value "completed"] ;
+  fhir:Procedure.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       a sct:56245008 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "56245008" ] ;
+       fhir:Coding.display [ fhir:value "Specimen preparation (procedure)" ]
+     ]
+  ] ;
+  fhir:Procedure.subject [
+     fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Patient/StockholmGenomicPatientExample> ;
+     fhir:Reference.reference [ fhir:value "Patient/StockholmGenomicPatientExample" ]
+  ] ;
+  fhir:Procedure.performer [
+     fhir:index 0 ;
+     fhir:Procedure.performer.actor [
+       fhir:Reference.type [ fhir:value "Organization" ] ;
+       fhir:Reference.identifier [
+         fhir:Identifier.system [ fhir:value "https://example.org/fhir/NamingSystem/organization" ] ;
+         fhir:Identifier.value [ fhir:value "example-laboratory" ]
+       ]
+     ] ;
+     fhir:Procedure.performer.onBehalfOf [
+       fhir:Reference.type [ fhir:value "Organization" ] ;
+       fhir:Reference.identifier [
+         fhir:Identifier.system [ fhir:value "https://example.org/fhir/NamingSystem/organization" ] ;
+         fhir:Identifier.value [ fhir:value "example-requester" ]
+       ]
+     ]
+  ] ;
+  fhir:Procedure.usedReference [
+     fhir:index 0 ;
+     fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Device/BioinformaticsPipelineDevice-Example> ;
+     fhir:Reference.reference [ fhir:value "Device/BioinformaticsPipelineDevice-Example" ]
+  ] .
+
+<https://example.org/fhir/Procedure/StockholmGenomicProcedureNucleicAcidSequencingExample> a fhir:Procedure ;
+  fhir:Resource.id [ fhir:value "StockholmGenomicProcedureNucleicAcidSequencingExample"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-nucleic-acid-sequencing" ;
+       fhir:index 0 ;
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-nucleic-acid-sequencing>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Procedure_StockholmGenomicProcedureNucleicAcidSequencingExample\"> </a><p class=\"res-header-id\"><b>Genererad berättande text: Procedure StockholmGenomicProcedureNucleicAcidSequencingExample</b></p><a name=\"StockholmGenomicProcedureNucleicAcidSequencingExample\"> </a><a name=\"hcStockholmGenomicProcedureNucleicAcidSequencingExample\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-stockholm-genomic-procedure-nucleic-acid-sequencing.html\">Stockholm Nucleic Acid Sequencing</a></p></div><p><b>Stockholm Genomic Procedure Nucleic Acid Sequencing Result</b>: <a href=\"DocumentReference-StockholmGenomicDataFileExample.html\">DocumentReference: status = current</a></p><p><b>Stockholm Genomic Nucleic Acid Sequencing Extension Number of Reads</b>: 100000</p><blockquote><p><b>Stockholm Genomic Nucleic Acid Sequencing Extension Read Cycle</b></p><ul><li>cycle-count: 151</li><li>read-type: <span title=\"Koder:{https://pub.regionstockholm.se/fhir/gdr/CodeSystem/stockholm-genomic-read-type-cs PE}\">Paired-end read</span></li></ul></blockquote><p><b>Stockholm Genomic Procedure Focus Extension</b>: <a href=\"Specimen-StockholmGenomicSpecimenExample.html\">Specimen: identifier = Placer Identifier: SPEC-1001,Filler Identifier: LAB-2001</a></p><p><b>partOf</b>: <a href=\"Procedure-StockholmGenomicProcedureLaboratoryProcessExample.html\">Procedure Laboratory procedure (procedure)</a></p><p><b>status</b>: Completed</p><p><b>category</b>: <span title=\"Koder:{http://snomed.info/sct 117040002}\">Nucleic acid sequencing (procedure)</span></p><p><b>subject</b>: <a href=\"Patient-StockholmGenomicPatientExample.html\">Anonym patient Female, Födelsedatum: 1985-01-01 ( urn:oid:1.2.3.4.5#P-1001)</a></p><h3>Performers</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Actor</b></td><td><b>OnBehalfOf</b></td></tr><tr><td style=\"display: none\">*</td><td>Identifier: <code>https://example.org/fhir/NamingSystem/organization</code>/example-laboratory</td><td>Identifier: <code>https://example.org/fhir/NamingSystem/organization</code>/example-requester</td></tr></table><p><b>usedReference</b>: <a href=\"Device-BioinformaticsPipelineDevice-Example.html\">Device: extension = urn:placeholder:device-documentation:bioinformatics-pipeline; identifier = UUID:1b6b25f0-1a1f-4b66-9c3e-9df2a9c6d0a1; status = active; manufacturer = Laboratory - Bioinformatics; serialNumber = BIOINF-PIPELINE-0001; type = Bioinformatic pipeline</a></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-nucleic-acid-sequencing-extension-result" ] ;
+     fhir:Extension.valueReference [
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/DocumentReference/StockholmGenomicDataFileExample> ;
+       fhir:Reference.reference [ fhir:value "DocumentReference/StockholmGenomicDataFileExample" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:Extension.url [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-nas-number-of-reads" ] ;
+     fhir:Extension.valueInteger [ fhir:value "100000"^^xsd:integer ]
+  ], [
+     fhir:index 2 ;
+     fhir:Element.extension [
+       fhir:index 0 ;
+       fhir:Extension.url [ fhir:value "cycle-count" ] ;
+       fhir:Extension.valueInteger [ fhir:value "151"^^xsd:integer ]
+     ], [
+       fhir:index 1 ;
+       fhir:Extension.url [ fhir:value "read-type" ] ;
+       fhir:Extension.valueCodeableConcept [
+         fhir:CodeableConcept.coding [
+           fhir:index 0 ;
+           fhir:Coding.system [ fhir:value "https://pub.regionstockholm.se/fhir/gdr/CodeSystem/stockholm-genomic-read-type-cs" ] ;
+           fhir:Coding.code [ fhir:value "PE" ] ;
+           fhir:Coding.display [ fhir:value "Paired-end read" ]
+         ] ;
+         fhir:CodeableConcept.text [ fhir:value "Paired-end read" ]
+       ]
+     ] ;
+     fhir:Extension.url [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-nas-read-cycle" ]
+  ], [
+     fhir:index 3 ;
+     fhir:Extension.url [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-extension-focus" ] ;
+     fhir:Extension.valueReference [
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Specimen/StockholmGenomicSpecimenExample> ;
+       fhir:Reference.reference [ fhir:value "Specimen/StockholmGenomicSpecimenExample" ]
+     ]
+  ] ;
+  fhir:Procedure.partOf [
+     fhir:index 0 ;
+     fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Procedure/StockholmGenomicProcedureLaboratoryProcessExample> ;
+     fhir:Reference.reference [ fhir:value "Procedure/StockholmGenomicProcedureLaboratoryProcessExample" ]
+  ] ;
+  fhir:Procedure.status [ fhir:value "completed"] ;
+  fhir:Procedure.category [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       a sct:117040002 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "117040002" ] ;
+       fhir:Coding.display [ fhir:value "Nucleic acid sequencing (procedure)" ]
+     ]
+  ] ;
+  fhir:Procedure.subject [
+     fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Patient/StockholmGenomicPatientExample> ;
+     fhir:Reference.reference [ fhir:value "Patient/StockholmGenomicPatientExample" ]
+  ] ;
+  fhir:Procedure.performer [
+     fhir:index 0 ;
+     fhir:Procedure.performer.actor [
+       fhir:Reference.type [ fhir:value "Organization" ] ;
+       fhir:Reference.identifier [
+         fhir:Identifier.system [ fhir:value "https://example.org/fhir/NamingSystem/organization" ] ;
+         fhir:Identifier.value [ fhir:value "example-laboratory" ]
+       ]
+     ] ;
+     fhir:Procedure.performer.onBehalfOf [
+       fhir:Reference.type [ fhir:value "Organization" ] ;
+       fhir:Reference.identifier [
+         fhir:Identifier.system [ fhir:value "https://example.org/fhir/NamingSystem/organization" ] ;
+         fhir:Identifier.value [ fhir:value "example-requester" ]
+       ]
+     ]
+  ] ;
+  fhir:Procedure.usedReference [
+     fhir:index 0 ;
+     fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Device/BioinformaticsPipelineDevice-Example> ;
+     fhir:Reference.reference [ fhir:value "Device/BioinformaticsPipelineDevice-Example" ]
+  ] .
+
+<https://example.org/fhir/Procedure/StockholmGenomicStudyAnalysisProcedureExample> a fhir:Procedure ;
+  fhir:Resource.id [ fhir:value "StockholmGenomicStudyAnalysisProcedureExample"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-study-analysis-procedure" ;
+       fhir:index 0 ;
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-study-analysis-procedure>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Procedure_StockholmGenomicStudyAnalysisProcedureExample\"> </a><p class=\"res-header-id\"><b>Genererad berättande text: Procedure StockholmGenomicStudyAnalysisProcedureExample</b></p><a name=\"StockholmGenomicStudyAnalysisProcedureExample\"> </a><a name=\"hcStockholmGenomicStudyAnalysisProcedureExample\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-stockholm-genomic-study-analysis-procedure.html\">Stockholm Genomic Study Analysis Procedure</a></p></div><p><b>Stockholm Genomic Study Analysis Extension Analysis Pipeline</b>: <a href=\"Device-BioinformaticsPipelineDevice-Example.html\">Device: extension = urn:placeholder:device-documentation:bioinformatics-pipeline; identifier = UUID:1b6b25f0-1a1f-4b66-9c3e-9df2a9c6d0a1; status = active; manufacturer = Laboratory - Bioinformatics; serialNumber = BIOINF-PIPELINE-0001; type = Bioinformatic pipeline</a></p><p><b>status</b>: Completed</p><p><b>category</b>: <span title=\"Koder:{http://terminology.hl7.org/CodeSystem/observation-category laboratory}\">Laboratory</span></p><p><b>subject</b>: <a href=\"Patient-StockholmGenomicPatientExample.html\">Anonym patient Female, Födelsedatum: 1985-01-01 ( urn:oid:1.2.3.4.5#P-1001)</a></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-study-analysis-extension-analysis-pipeline" ] ;
+     fhir:Extension.valueReference [
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Device/BioinformaticsPipelineDevice-Example> ;
+       fhir:Reference.reference [ fhir:value "Device/BioinformaticsPipelineDevice-Example" ]
+     ]
+  ] ;
+  fhir:Procedure.status [ fhir:value "completed"] ;
+  fhir:Procedure.category [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/observation-category" ] ;
+       fhir:Coding.code [ fhir:value "laboratory" ]
+     ]
+  ] ;
+  fhir:Procedure.subject [
+     fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Patient/StockholmGenomicPatientExample> ;
+     fhir:Reference.reference [ fhir:value "Patient/StockholmGenomicPatientExample" ]
+  ] .
+
+<https://example.org/fhir/DocumentReference/StockholmGenomicDataFileExample> a fhir:DocumentReference ;
+  fhir:Resource.id [ fhir:value "StockholmGenomicDataFileExample"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-data-file" ;
+       fhir:index 0 ;
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-data-file>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"DocumentReference_StockholmGenomicDataFileExample\"> </a><p class=\"res-header-id\"><b>Genererad berättande text: DocumentReference StockholmGenomicDataFileExample</b></p><a name=\"StockholmGenomicDataFileExample\"> </a><a name=\"hcStockholmGenomicDataFileExample\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-stockholm-genomic-data-file.html\">Stockholm Genomic Data File</a></p></div><p><b>status</b>: Current</p><blockquote><p><b>content</b></p><h3>Attachments</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>ContentType</b></td><td><b>Url</b></td><td><b>Title</b></td><td><b>Creation</b></td></tr><tr><td style=\"display: none\">*</td><td>application/gzip</td><td><a href=\"https://example.org/files/sample.fastq.gz\">https://example.org/files/sample.fastq.gz</a></td><td>sample.fastq.gz</td><td>2026-01-02</td></tr></table></blockquote></div>"
+  ] ;
+  fhir:DocumentReference.status [ fhir:value "current"] ;
+  fhir:DocumentReference.content [
+     fhir:index 0 ;
+     fhir:DocumentReference.content.attachment [
+       fhir:Attachment.contentType [ fhir:value "application/gzip" ] ;
+       fhir:Attachment.url [ fhir:value "https://example.org/files/sample.fastq.gz" ] ;
+       fhir:Attachment.title [ fhir:value "sample.fastq.gz" ] ;
+       fhir:Attachment.creation [ fhir:value "2026-01-02"^^xsd:date ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://pub.regionstockholm.se/fhir/implementationguide/gdr/Bundle/StockholmGenomicBundleExample.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,116 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "stockholm-genomic-draft-cs"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: CodeSystem stockholm-genomic-draft-cs</b></p><a name=\"stockholm-genomic-draft-cs\"> </a><a name=\"hcstockholm-genomic-draft-cs\"> </a><p>Detta case-sensitive kodsystem <code>https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs</code> definierar följande koder:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Kod</b></td></tr><tr><td style=\"white-space:nowrap\">germline-variation<a name=\"stockholm-genomic-draft-cs-germline-variation\"> </a></td></tr><tr><td style=\"white-space:nowrap\">somatic-variation<a name=\"stockholm-genomic-draft-cs-somatic-variation\"> </a></td></tr><tr><td style=\"white-space:nowrap\">metagenomic<a name=\"stockholm-genomic-draft-cs-metagenomic\"> </a></td></tr><tr><td style=\"white-space:nowrap\">whole-genome-sequencing<a name=\"stockholm-genomic-draft-cs-whole-genome-sequencing\"> </a></td></tr><tr><td style=\"white-space:nowrap\">whole-exome-sequencing<a name=\"stockholm-genomic-draft-cs-whole-exome-sequencing\"> </a></td></tr><tr><td style=\"white-space:nowrap\">whole-transcriptome-sequencing<a name=\"stockholm-genomic-draft-cs-whole-transcriptome-sequencing\"> </a></td></tr><tr><td style=\"white-space:nowrap\">gene-panel-sequencing<a name=\"stockholm-genomic-draft-cs-gene-panel-sequencing\"> </a></td></tr><tr><td style=\"white-space:nowrap\">chromosomal-microarray-analysis<a name=\"stockholm-genomic-draft-cs-chromosomal-microarray-analysis\"> </a></td></tr><tr><td style=\"white-space:nowrap\">methylation-array-analysis<a name=\"stockholm-genomic-draft-cs-methylation-array-analysis\"> </a></td></tr><tr><td style=\"white-space:nowrap\">optical-genome-mapping<a name=\"stockholm-genomic-draft-cs-optical-genome-mapping\"> </a></td></tr><tr><td style=\"white-space:nowrap\">blood-source<a name=\"stockholm-genomic-draft-cs-blood-source\"> </a></td></tr><tr><td style=\"white-space:nowrap\">bone-marrow-source<a name=\"stockholm-genomic-draft-cs-bone-marrow-source\"> </a></td></tr><tr><td style=\"white-space:nowrap\">tissue-source<a name=\"stockholm-genomic-draft-cs-tissue-source\"> </a></td></tr><tr><td style=\"white-space:nowrap\">saliva-source<a name=\"stockholm-genomic-draft-cs-saliva-source\"> </a></td></tr><tr><td style=\"white-space:nowrap\">urine-source<a name=\"stockholm-genomic-draft-cs-urine-source\"> </a></td></tr><tr><td style=\"white-space:nowrap\">buccal-swab-source<a name=\"stockholm-genomic-draft-cs-buccal-swab-source\"> </a></td></tr><tr><td style=\"white-space:nowrap\">muscle-source<a name=\"stockholm-genomic-draft-cs-muscle-source\"> </a></td></tr><tr><td style=\"white-space:nowrap\">dna-material<a name=\"stockholm-genomic-draft-cs-dna-material\"> </a></td></tr><tr><td style=\"white-space:nowrap\">rna-material<a name=\"stockholm-genomic-draft-cs-rna-material\"> </a></td></tr><tr><td style=\"white-space:nowrap\">cfdna-material<a name=\"stockholm-genomic-draft-cs-cfdna-material\"> </a></td></tr><tr><td style=\"white-space:nowrap\">miRNA-material<a name=\"stockholm-genomic-draft-cs-miRNA-material\"> </a></td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "StockholmGenomicDraftCS"] ;
+  fhir:CodeSystem.title [ fhir:value "Stockholm Genomic Draft Code System"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-22T11:24:06+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "Region Stockholm"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Region Stockholm" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.regionstockholm.se" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Provisional codes used by draft genomic value sets. The codes and their intended meanings require terminology review before use."] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "SE" ] ;
+       fhir:Coding.display [ fhir:value "Sweden" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "21"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "germline-variation" ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "somatic-variation" ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "metagenomic" ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "whole-genome-sequencing" ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "whole-exome-sequencing" ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "whole-transcriptome-sequencing" ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "gene-panel-sequencing" ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "chromosomal-microarray-analysis" ]
+  ], [
+     fhir:index 8 ;
+     fhir:CodeSystem.concept.code [ fhir:value "methylation-array-analysis" ]
+  ], [
+     fhir:index 9 ;
+     fhir:CodeSystem.concept.code [ fhir:value "optical-genome-mapping" ]
+  ], [
+     fhir:index 10 ;
+     fhir:CodeSystem.concept.code [ fhir:value "blood-source" ]
+  ], [
+     fhir:index 11 ;
+     fhir:CodeSystem.concept.code [ fhir:value "bone-marrow-source" ]
+  ], [
+     fhir:index 12 ;
+     fhir:CodeSystem.concept.code [ fhir:value "tissue-source" ]
+  ], [
+     fhir:index 13 ;
+     fhir:CodeSystem.concept.code [ fhir:value "saliva-source" ]
+  ], [
+     fhir:index 14 ;
+     fhir:CodeSystem.concept.code [ fhir:value "urine-source" ]
+  ], [
+     fhir:index 15 ;
+     fhir:CodeSystem.concept.code [ fhir:value "buccal-swab-source" ]
+  ], [
+     fhir:index 16 ;
+     fhir:CodeSystem.concept.code [ fhir:value "muscle-source" ]
+  ], [
+     fhir:index 17 ;
+     fhir:CodeSystem.concept.code [ fhir:value "dna-material" ]
+  ], [
+     fhir:index 18 ;
+     fhir:CodeSystem.concept.code [ fhir:value "rna-material" ]
+  ], [
+     fhir:index 19 ;
+     fhir:CodeSystem.concept.code [ fhir:value "cfdna-material" ]
+  ], [
+     fhir:index 20 ;
+     fhir:CodeSystem.concept.code [ fhir:value "miRNA-material" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

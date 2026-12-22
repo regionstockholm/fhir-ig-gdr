@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="stockholm-genomic-device-type-cs"/>
+  <language value="sv"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: CodeSystem stockholm-genomic-device-type-cs</b></p><a name="stockholm-genomic-device-type-cs"> </a><a name="hcstockholm-genomic-device-type-cs"> </a><p>Detta case-insensitive kodsystem <code>https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-device-type-cs</code> definierar följande koder:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Kod</b></td><td><b>Visning</b></td></tr><tr><td style="white-space:nowrap">library-prep-kit<a name="stockholm-genomic-device-type-cs-library-prep-kit"> </a></td><td>Library preparation kit</td></tr><tr><td style="white-space:nowrap">bait-set<a name="stockholm-genomic-device-type-cs-bait-set"> </a></td><td>Bait set</td></tr><tr><td style="white-space:nowrap">sequencing-platform<a name="stockholm-genomic-device-type-cs-sequencing-platform"> </a></td><td>Gene sequencing platform</td></tr><tr><td style="white-space:nowrap">bioinformatic-pipeline<a name="stockholm-genomic-device-type-cs-bioinformatic-pipeline"> </a></td><td>Bioinformatic pipeline</td></tr></table></div>
+  </text>
+  <url value="https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-device-type-cs"/>
+  <version value="0.1.0"/>
+  <name value="StockholmGenomicDeviceTypeCS"/>
+  <title value="Stockholm Genomic Device Type CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-22T11:24:06+00:00"/>
+  <publisher value="Region Stockholm"/>
+  <contact>
+    <name value="Region Stockholm"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.regionstockholm.se"/>
+    </telecom>
+  </contact>
+  <description value="Custom code system representing genomic device types from the mindmap."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="SE"/>
+      <display value="Sweden"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="false"/>
+  <content value="complete"/>
+  <count value="4"/>
+  <concept>
+    <code value="library-prep-kit"/>
+    <display value="Library preparation kit"/>
+  </concept>
+  <concept>
+    <code value="bait-set"/>
+    <display value="Bait set"/>
+  </concept>
+  <concept>
+    <code value="sequencing-platform"/>
+    <display value="Gene sequencing platform"/>
+  </concept>
+  <concept>
+    <code value="bioinformatic-pipeline"/>
+    <display value="Bioinformatic pipeline"/>
+  </concept>
+</CodeSystem>

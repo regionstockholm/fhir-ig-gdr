@@ -1,0 +1,365 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+
+
+
+<html xml:lang="sv" xmlns="http://www.w3.org/1999/xhtml" lang="sv" dir="ltr">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>Stockholm Genomic Study Data Format ValueSet - Region Stockholm Genomic Data Repository FHIR Implementation Guide v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+    <link href="assets/css/liquid.css" rel="stylesheet" />
+    <link href="assets/css/project.css" rel="stylesheet"/>
+  	<link href="assets/css/region-stockholm.css" rel="stylesheet"/>
+<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg"/>
+<link rel="shortcut icon" href="assets/images/favicon.svg"/>
+
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+    <script type="text/javascript" src="fhir-publisher-scripts.js"> </script>
+    <script type="text/javascript" src="assets/js/direction-management.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="fhir-logo" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="fhir-logo" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="fhir-logo" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="fhir-logo" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body>
+
+	  <script type="text/javascript" src="assets/js/prism.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-fhirpath.js"></script>
+	  <script type="text/javascript" src="assets/js/prism-cql.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"16.36"}
+    h3,h4,h5,h6{--heading-prefix:"16.36"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <div id="rs-nav">
+  <a id="rs-logo" data-no-external="true" href="https://www.regionstockholm.se">
+    <img height="50" alt="Region Stockholm" src="assets/images/Region_Stockholm_vit_frizon.svg"/>
+  </a>
+</div>
+
+
+        <div id="ig-status" data-fhir="generated">
+          <p><span style="font-size:12pt;font-weight:bold">Region Stockholm Genomic Data Repository FHIR Implementation Guide</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+
+  <img alt="Sweden flagga" src="../assets/images/swe.svg" height="16" title="Sweden"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment" data-fhir="generated">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <ul class="nav navbar-nav">
+  <li><a href="index.html">Hem</a></li>
+  <li><a href="introduction.html">Inledning</a></li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Funktionellt<b class="caret"> </b></a>
+    <ul class="dropdown-menu">
+      <li><a href="information-basis.html">Informationsunderlag</a></li>
+      <li><a href="use-cases.html">Användningsfall</a></li>
+      <li><a href="roles-and-responsibilities.html">Roller och ansvar</a></li>
+      <li><a href="mappings.html">Mappning till profiler</a></li>
+    </ul>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Implementering<b class="caret"> </b></a>
+    <ul class="dropdown-menu">
+      <li><a href="rest-interactions.html">REST-interaktioner och sökparametrar</a></li>
+      <li><a href="expected-responses.html">Förväntade svar</a></li>
+      <li><a href="capabilitystatement.html">CapabilityStatement</a></li>
+      <li><a href="error-handling.html">Felhantering</a></li>
+      <li><a href="security.html">Säkerhet och behörighet</a></li>
+      <li><a href="testing.html">Testning och validering</a></li>
+    </ul>
+  </li>
+  <li class="dropdown">
+    <a data-toggle="dropdown" href="#" class="dropdown-toggle">Om<b class="caret"> </b></a>
+    <ul class="dropdown-menu">
+      <li><a href="about.html">Styrning och förvaltning</a></li>
+      <li><a href="downloads.html">Nedladdningar</a></li>
+      <li><a href="version-history.html">Versionshistorik</a></li>
+    </ul>
+  </li>
+  <li><a href="artifacts.html">Artefakter</a></li>
+  <li><a href="https://pub.regionstockholm.se/fhir/implementationguide/" target="_blank" rel="noopener">FHIR Implementation Guides <span aria-hidden="true">&#8599;</span></a></li>
+</ul>
+
+            </div>  <!-- /.nav-collapse -->
+
+              
+
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment" data-fhir="generated">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Sammanfattning av artefakter</b></a></li><li><b>Stockholm Genomic Study Data Format ValueSet</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<!-- layouts\layout-valueset -->
+<div class="col-12">
+  <!--ReleaseHeader--><p id="publish-box">Region Stockholm Genomic Data Repository FHIR Implementation Guide - Lokal utvecklingsbygge (v0.1.0) byggt av FHIR (HL7® FHIR® Standard) Build Tools. Se <a href='https://pub.regionstockholm.se/fhir/implementationguide/gdr/history.html'>katalogen över publicerade versioner</a></p><!--EndReleaseHeader-->
+  
+
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li class="active">
+    <a href="#">Berättande innehåll</a>
+  </li>
+
+
+
+  
+    <li>
+      <a href="ValueSet-stockholm-genomic-study-data-format-vs.xml.html">XML</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="ValueSet-stockholm-genomic-study-data-format-vs.json.html">JSON</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="ValueSet-stockholm-genomic-study-data-format-vs.ttl.html">TTL</a>
+    </li>
+  
+
+
+
+</ul>
+
+  <a name="root"> </a>
+  <h2 id="root">ValueSet: Stockholm Genomic Study Data Format ValueSet
+
+  </h2>
+  <table class="colsd" data-fhir="generated">
+
+    <tr>
+      <td colspan="4"><i>Officiell URL</i>: <span class="copy-text">https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-study-data-format-vs<button title="Klicka för att kopiera URL" class="btn-copy" data-clipboard-text="https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-study-data-format-vs"/></span>
+      </td>
+      <td><i>Version</i>:
+      <span class="copy-text">0.1.0<button title="Klicka för att kopiera versionsspecificerad URL" class="btn-copy" data-clipboard-text="https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-study-data-format-vs|0.1.0"/></span>
+      </td>
+      <td style="text-align: right;border-left-style: hidden" title="Aktivera detta för att se ändringar sedan den senaste officiella versionen">
+        <span id="toggle-change-display"><label style="margin:0;font-weight:normal" for="showChanges">Markera textändringar?</label>
+  
+        <input style="margin:0" type="checkbox" id="showChanges" data-fhir-action="toggle-changes"/>
+  
+      </span>
+      </td>
+    </tr>
+
+    <tr>
+
+
+
+
+
+
+
+      <td colspan="5">
+        
+          Draft
+          
+
+            per 
+2026-12-22
+
+          
+        
+      </td>
+
+
+
+      <td><i>Beräkningsbart namn</i>: <span style="font-family: monospace;">StockholmGenomicStudyDataFormatVS</span></td>
+    </tr>
+
+
+
+
+  </table>
+
+<div data-fhir="generated">
+<p>Extends the HL7 genomics-reporting genomic-study-data-format value set with Stockholm-specific codes.</p>
+
+</div>
+
+
+  <p>
+    <b>References</b>
+  </p>
+  
+<ul>
+ <li><a href="StructureDefinition-stockholm-genomic-analysis-extension-pedigree.html">Genomic Study Analysis Extension Pedigree</a></li>
+ <li><a href="StructureDefinition-stockholm-genomic-study-analysis-procedure.html">Stockholm Genomic Study Analysis Procedure</a></li>
+</ul>
+
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <a name="definition"> </a>
+
+<!-- Content Logical Definition heading in the fragment -->
+  <h3>Logisk definition (CLD)</h3>
+<div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated"><p class="res-header-id"></p><a name="stockholm-genomic-study-data-format-vs"> </a><a name="hcstockholm-genomic-study-data-format-vs"> </a><p>Denna värdemängd inkluderar koder baserat på följande regler:</p>
+<ul><li>Importera alla koder som finns i <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/ValueSet-genomic-study-data-format-vs.html">Genomic Study Data Format ValueSet</a></li>
+<li>Inkludera alla koder som definieras i <a href="CodeSystem-stockholm-genomic-study-data-format-cs.html"><code>https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs</code></a><span title="Versionen är inte uttryckligen angiven, vilket innebär att den är fast till den version som tillhandahålls i denna specifikation"> version &#x1F4E6;0.1.0</span></li></ul></div>
+
+  <p>&#160;</p>
+  <a name="expansion"> </a>
+  <h3 id="expansion">Expansion</h3>
+
+  <div xmlns="http://www.w3.org/1999/xhtml" data-fhir="generated"><p class="res-header-id"/><div style="border: black 1px dotted; background-color: #EEEEEE; padding: 8px; margin-bottom: 8px"><p>Expansion utförd internt baserad på:</p><ul><li><a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html">codesystem Genomic Study Data Format CodeSystem v3.0.0 (CodeSystem)</a><span class="copy-text-inline"><button data-clipboard-text="http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs|3.0.0" title="Klicka för att kopiera URL" class="btn-copy" aria-label="copy"> </button></span></li><li><a href="CodeSystem-stockholm-genomic-study-data-format-cs.html">codesystem Stockholm Genomic Study Data Format Code System v0.1.0 (CodeSystem)</a><span class="copy-text-inline"><button data-clipboard-text="https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs|0.1.0" title="Klicka för att kopiera URL" class="btn-copy" aria-label="copy"> </button></span></li><li><a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/ValueSet-genomic-study-data-format-vs.html">valueset Genomic Study Data Format ValueSet v3.0.0 (ValueSet)</a><span class="copy-text-inline"><button data-clipboard-text="http://hl7.org/fhir/uv/genomics-reporting/ValueSet/genomic-study-data-format-vs|3.0.0" title="Klicka för att kopiera URL" class="btn-copy" aria-label="copy"> </button></span></li></ul></div><p>Denna värdemängd innehåller 44 begrepp</p><table class="codes" data-fhir="generated"><tr><td><b>System</b></td><td style="white-space:nowrap"><b>Kod</b></td><td><b>Visning (sv)</b></td><td><b>JSON</b></td><td><b>XML</b></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-bam"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-bam">bam</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;bam&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;bam&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-bed"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-bed">bed</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;bed&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;bed&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-bedpe"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-bedpe">bedpe</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;bedpe&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;bedpe&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-bedgraph"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-bedgraph">bedgraph</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;bedgraph&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;bedgraph&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-bigbed"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-bigbed">bigbed</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;bigbed&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;bigbed&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-bigWig"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-bigWig">bigWig</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;bigWig&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;bigWig&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-birdsuite-files"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-birdsuite-files">birdsuite-files</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;birdsuite-files&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;birdsuite-files&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-broadpeak"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-broadpeak">broadpeak</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;broadpeak&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;broadpeak&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-cbs"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-cbs">cbs</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;cbs&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;cbs&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-chemical-reactivity-probing-profiles"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-chemical-reactivity-probing-profiles">chemical-reactivity-probing-profiles</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;chemical-reactivity-probing-profiles&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;chemical-reactivity-probing-profiles&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-chrom-sizes"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-chrom-sizes">chrom-sizes</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;chrom-sizes&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;chrom-sizes&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-cn"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-cn">cn</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;cn&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;cn&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-custom-file-formats"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-custom-file-formats">custom-file-formats</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;custom-file-formats&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;custom-file-formats&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-cytoband"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-cytoband">cytoband</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;cytoband&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;cytoband&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-fasta"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-fasta">fasta</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;fasta&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;fasta&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-gct"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-gct">gct</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;gct&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;gct&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-cram"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-cram">cram</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;cram&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;cram&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-genepred"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-genepred">genepred</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;genepred&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;genepred&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-gff-gtf"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-gff-gtf">gff-gtf</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;gff-gtf&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;gff-gtf&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-gistic"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-gistic">gistic</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;gistic&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;gistic&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-goby"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-goby">goby</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;goby&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;goby&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-gwas"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-gwas">gwas</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;gwas&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;gwas&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-igv"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-igv">igv</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;igv&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;igv&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-loh"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-loh">loh</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;loh&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;loh&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-maf-multiple-alignment-format"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-maf-multiple-alignment-format">maf-multiple-alignment-format</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;maf-multiple-alignment-format&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;maf-multiple-alignment-format&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-maf-mutation-annotation-format"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-maf-mutation-annotation-format">maf-mutation-annotation-format</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;maf-mutation-annotation-format&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;maf-mutation-annotation-format&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-merged-bam-file"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-merged-bam-file">merged-bam-file</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;merged-bam-file&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;merged-bam-file&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-mut"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-mut">mut</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;mut&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;mut&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-narrowpeak"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-narrowpeak">narrowpeak</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;narrowpeak&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;narrowpeak&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-psl"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-psl">psl</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;psl&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;psl&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-res"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-res">res</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;res&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;res&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-rna-secondary-structure-formats"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-rna-secondary-structure-formats">rna-secondary-structure-formats</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;rna-secondary-structure-formats&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;rna-secondary-structure-formats&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-sam"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-sam">sam</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;sam&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;sam&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-sample-info-attributes-file"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-sample-info-attributes-file">sample-info-attributes-file</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;sample-info-attributes-file&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;sample-info-attributes-file&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-seg"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-seg">seg</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;seg&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;seg&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-tdf"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-tdf">tdf</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;tdf&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;tdf&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-track-line"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-track-line">track-line</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;track-line&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;track-line&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-type-line"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-type-line">type-line</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;type-line&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;type-line&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-vcf"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-vcf">vcf</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;vcf&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;vcf&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs-wig"> </a><code>http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="http://hl7.org/fhir/uv/genomics-reporting/STU3/CodeSystem-genomic-study-data-format-cs.html#genomic-study-data-format-cs-wig">wig</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;3.0.0&quot;, &quot;code&quot;: &quot;wig&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;3.0.0&quot;/&gt;&lt;code value=&quot;wig&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs-fastQ"> </a><code>https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="CodeSystem-stockholm-genomic-study-data-format-cs.html#stockholm-genomic-study-data-format-cs-fastQ">fastQ</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;fastQ&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;fastQ&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs-spring"> </a><code>https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="CodeSystem-stockholm-genomic-study-data-format-cs.html#stockholm-genomic-study-data-format-cs-spring">spring</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;spring&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;spring&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs-pedigree"> </a><code>https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="CodeSystem-stockholm-genomic-study-data-format-cs.html#stockholm-genomic-study-data-format-cs-pedigree">pedigree</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;pedigree&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;pedigree&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr><tr><td><a name="x-https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs-config"> </a><code>https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs</code></td><td style="white-space:nowrap">  <a href="CodeSystem-stockholm-genomic-study-data-format-cs.html#stockholm-genomic-study-data-format-cs-config">config</a></td><td/><td><span class="copy-text-inline"><button data-clipboard-text="{&quot;system&quot;: &quot;https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs&quot;, &quot;version&quot;: &quot;0.1.0&quot;, &quot;code&quot;: &quot;config&quot;}" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td><td><span class="copy-text-inline"><button data-clipboard-text="&lt;coding&gt;&lt;system value=&quot;https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs&quot;/&gt;&lt;version value=&quot;0.1.0&quot;/&gt;&lt;code value=&quot;config&quot;/&gt;&lt;/coding&gt;" title="Klicka för att kopiera som Coding" class="btn-copy" aria-label="copy"> </button></span></td></tr></table></div>
+
+  <hr/>
+  <p>
+    <a href="http://build.fhir.org/ig/FHIR/ig-guidance/readingIgs.html#terminology">Beskrivning av ovanstående tabell(er)</a>.
+  </p>
+
+  
+
+  <!-- insert notes if present -->
+  
+
+
+
+  
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+  <script type="text/javascript" src="assets/js/flags.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <script type="text/javascript" src="assets/js/togglechanges.js"> </script>
+  <script type="text/javascript" src="assets/js/requirements-table.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container" data-fhir="generated">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+
+
+
+          IG © 2024+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.regionstockholm.se">Region Stockholm</a>.  
+          Paket regionstockholm.gdr#0.1.0 baserat på <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>.
+          Genererad 
+  <span title="2026-12-22 11:24:00 +0000">
+    2026-12-22
+  </span>
+
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Länkar: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Innehållsförteckning</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="../qa.html">QA-rapport</a>
+                 
+                
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

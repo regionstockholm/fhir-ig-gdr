@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="stockholm-genomic-analysis-method"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: ValueSet stockholm-genomic-analysis-method</b></p><a name="stockholm-genomic-analysis-method"> </a><a name="hcstockholm-genomic-analysis-method"> </a><ul><li>Include dessa koder enligt definitionen i <a href="CodeSystem-stockholm-genomic-draft-cs.html"><code>https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs</code></a><span title="Versionen är inte uttryckligen angiven, vilket innebär att den är fast till den version som tillhandahålls i denna specifikation"> version &#x1F4E6;0.1.0</span><table class="none"><tr><td style="white-space:nowrap"><b>Kod</b></td><td><b>Visning</b></td></tr><tr><td><a href="CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-whole-genome-sequencing">whole-genome-sequencing</a></td><td/></tr><tr><td><a href="CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-whole-exome-sequencing">whole-exome-sequencing</a></td><td/></tr><tr><td><a href="CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-whole-transcriptome-sequencing">whole-transcriptome-sequencing</a></td><td/></tr><tr><td><a href="CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-gene-panel-sequencing">gene-panel-sequencing</a></td><td/></tr><tr><td><a href="CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-chromosomal-microarray-analysis">chromosomal-microarray-analysis</a></td><td/></tr><tr><td><a href="CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-methylation-array-analysis">methylation-array-analysis</a></td><td/></tr><tr><td><a href="CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-optical-genome-mapping">optical-genome-mapping</a></td><td/></tr></table></li></ul></div>
+  </text>
+  <url value="https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-analysis-method"/>
+  <version value="0.1.0"/>
+  <name value="StockholmGenomicAnalysisMethodVS"/>
+  <title value="Stockholm Genomic Analysis Method"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-22T11:24:06+00:00"/>
+  <publisher value="Region Stockholm"/>
+  <contact>
+    <name value="Region Stockholm"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.regionstockholm.se"/>
+    </telecom>
+  </contact>
+  <description value="Techniques used to perform genomic analyses.&#xD;&#xA;The concepts describe the analysis method, rather than the complete&#xD;&#xA;laboratory procedure or its execution status."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="SE"/>
+      <display value="Sweden"/>
+    </coding>
+  </jurisdiction>
+  <compose>
+    <include>
+      <system value="https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs"/>
+      <concept>
+        <code value="whole-genome-sequencing"/>
+      </concept>
+      <concept>
+        <code value="whole-exome-sequencing"/>
+      </concept>
+      <concept>
+        <code value="whole-transcriptome-sequencing"/>
+      </concept>
+      <concept>
+        <code value="gene-panel-sequencing"/>
+      </concept>
+      <concept>
+        <code value="chromosomal-microarray-analysis"/>
+      </concept>
+      <concept>
+        <code value="methylation-array-analysis"/>
+      </concept>
+      <concept>
+        <code value="optical-genome-mapping"/>
+      </concept>
+    </include>
+  </compose>
+</ValueSet>

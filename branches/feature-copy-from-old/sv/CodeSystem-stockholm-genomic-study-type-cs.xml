@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="stockholm-genomic-study-type-cs"/>
+  <language value="sv"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: CodeSystem stockholm-genomic-study-type-cs</b></p><a name="stockholm-genomic-study-type-cs"> </a><a name="hcstockholm-genomic-study-type-cs"> </a><p>Detta case-insensitive kodsystem <code>https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-type-cs</code> definierar följande koder:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Kod</b></td><td><b>Visning</b></td></tr><tr><td style="white-space:nowrap">wgs<a name="stockholm-genomic-study-type-cs-wgs"> </a></td><td>Whole Genome Sequencing</td></tr><tr><td style="white-space:nowrap">wes<a name="stockholm-genomic-study-type-cs-wes"> </a></td><td>Whole Exome Sequencing</td></tr><tr><td style="white-space:nowrap">panel<a name="stockholm-genomic-study-type-cs-panel"> </a></td><td>Panel Sequencing</td></tr><tr><td style="white-space:nowrap">wts<a name="stockholm-genomic-study-type-cs-wts"> </a></td><td>Whole Transcriptome Sequencing</td></tr><tr><td style="white-space:nowrap">cma<a name="stockholm-genomic-study-type-cs-cma"> </a></td><td>Clinical Microarray</td></tr><tr><td style="white-space:nowrap">methylation<a name="stockholm-genomic-study-type-cs-methylation"> </a></td><td>Methylation Array</td></tr><tr><td style="white-space:nowrap">ogm<a name="stockholm-genomic-study-type-cs-ogm"> </a></td><td>Optical Genome Mapping</td></tr></table></div>
+  </text>
+  <url value="https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-type-cs"/>
+  <version value="0.1.0"/>
+  <name value="StockholmGenomicStudyTypeCS"/>
+  <title value="Stockholm Genomic Study Type CodeSystem"/>
+  <status value="draft"/>
+  <experimental value="false"/>
+  <date value="2026-12-22T11:24:06+00:00"/>
+  <publisher value="Region Stockholm"/>
+  <contact>
+    <name value="Region Stockholm"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.regionstockholm.se"/>
+    </telecom>
+  </contact>
+  <description value="Local Stockholm-specific genomic study type codes."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="SE"/>
+      <display value="Sweden"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="false"/>
+  <content value="complete"/>
+  <count value="7"/>
+  <concept>
+    <code value="wgs"/>
+    <display value="Whole Genome Sequencing"/>
+  </concept>
+  <concept>
+    <code value="wes"/>
+    <display value="Whole Exome Sequencing"/>
+  </concept>
+  <concept>
+    <code value="panel"/>
+    <display value="Panel Sequencing"/>
+  </concept>
+  <concept>
+    <code value="wts"/>
+    <display value="Whole Transcriptome Sequencing"/>
+  </concept>
+  <concept>
+    <code value="cma"/>
+    <display value="Clinical Microarray"/>
+  </concept>
+  <concept>
+    <code value="methylation"/>
+    <display value="Methylation Array"/>
+  </concept>
+  <concept>
+    <code value="ogm"/>
+    <display value="Optical Genome Mapping"/>
+  </concept>
+</CodeSystem>

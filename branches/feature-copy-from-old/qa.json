@@ -6,15 +6,15 @@
   "status" : "draft",
   "package-id" : "regionstockholm.gdr",
   "ig-ver" : "0.1.0",
-  "date" : "Tue, 22 Dec, 2026 08:29:07 +0000",
-  "dateISO8601" : "2026-12-22T08:29:07+00:00",
-  "errs" : 1,
-  "warnings" : 0,
-  "hints" : 2,
+  "date" : "Tue, 22 Dec, 2026 11:24:06 +0000",
+  "dateISO8601" : "2026-12-22T11:24:06+00:00",
+  "errs" : 15,
+  "warnings" : 36,
+  "hints" : 107,
   "broken-links" : 0,
   "suppressed-hints" : 0,
   "suppressed-warnings" : 4,
   "version" : "4.0.1",
   "tool" : "6.0.0-snapshot1 (3)",
-  "maxMemory" : 633480728
+  "maxMemory" : 2858419288
 }

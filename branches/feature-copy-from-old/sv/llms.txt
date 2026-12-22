@@ -21,6 +21,78 @@
 
 ## Resources
 
+### CodeSystems
+
+* [Stockholm Genomic Device Type CodeSystem](CodeSystem-stockholm-genomic-device-type-cs.md)
+* [Stockholm Genomic Draft Code System](CodeSystem-stockholm-genomic-draft-cs.md)
+* [Stockholm Genomic Read Type CodeSystem](CodeSystem-stockholm-genomic-read-type-cs.md)
+* [Stockholm Genomic Study Data Format Code System](CodeSystem-stockholm-genomic-study-data-format-cs.md)
+* [Stockholm Genomic Study Type CodeSystem](CodeSystem-stockholm-genomic-study-type-cs.md)
+
+### ValueSets
+
+* [Stockholm Genomic Study Type ValueSet](ValueSet-Stockholm-genomic-study-type-vs.md)
+* [Stockholm Genomic Analysis Focus](ValueSet-stockholm-genomic-analysis-focus.md)
+* [Stockholm Genomic Analysis Method](ValueSet-stockholm-genomic-analysis-method.md)
+* [Stockholm Allowed Device Statuses](ValueSet-stockholm-genomic-device-status-vs.md)
+* [Stockholm Genomic Device Types](ValueSet-stockholm-genomic-device-type-vs.md)
+* [Stockholm Genomic Procedure Status ValueSet](ValueSet-stockholm-genomic-procedure-status-vs.md)
+* [Stockholm Genomic Read Type ValueSet](ValueSet-stockholm-genomic-read-type-vs.md)
+* [Stockholm Genomic Specimen Source](ValueSet-stockholm-genomic-specimen-source.md)
+* [Stockholm Genomic Specimen Type](ValueSet-stockholm-genomic-specimen-type.md)
+* [Stockholm Genomic Study Data Format ValueSet](ValueSet-stockholm-genomic-study-data-format-vs.md)
+
+### Resource Profiles
+
+* [Stockholm Genomic Study](StructureDefinition-Stockholm-genomic-study-procedure.md)
+* [Stockholm Genomic Submission Bundle](StructureDefinition-stockholm-genomic-bundle.md)
+* [Stockholm Genomic Data File](StructureDefinition-stockholm-genomic-data-file.md)
+* [Stockholm Device](StructureDefinition-stockholm-genomic-device.md)
+* [Stockholm Genomic Patient](StructureDefinition-stockholm-genomic-patient.md)
+* [Stockholm Genomic ProcedureLaboratory Process](StructureDefinition-stockholm-genomic-procedure-laboratory-process.md)
+* [Stockholm Genomic Library Preparation](StructureDefinition-stockholm-genomic-procedure-library-preparation.md)
+* [Stockholm Nucleic Acid Sequencing](StructureDefinition-stockholm-genomic-procedure-nucleic-acid-sequencing.md)
+* [Stockholm Genomic Related Person](StructureDefinition-stockholm-genomic-related-person.md)
+* [Stockholm Genomic Specimen](StructureDefinition-stockholm-genomic-specimen.md)
+* [Stockholm Genomic Study Analysis Procedure](StructureDefinition-stockholm-genomic-study-analysis-procedure.md)
+
+### Extensions
+
+* [Stockholm Genomic Procedure Extension Library Preparation](StructureDefinition-StockholmGenomicProcedureExtensionLibraryPreparation.md)
+* [Genomic Study Analysis Extension Pedigree](StructureDefinition-stockholm-genomic-analysis-extension-pedigree.md)
+* [Stockholm Genomic Data File Extension Specimen](StructureDefinition-stockholm-genomic-datafile-extension-specimen.md)
+* [Stockholm Genomic Extension Device Documentation](StructureDefinition-stockholm-genomic-extension-device-documentation.md)
+* [Stockholm Genomic Extension Specimen](StructureDefinition-stockholm-genomic-extension-specimen.md)
+* [Stockholm Genomic Library Preparation Extension Panel Name](StructureDefinition-stockholm-genomic-library-preparation-extension-panel-name.md)
+* [Stockholm Genomic Nucleic Acid Sequencing Extension Number of Reads](StructureDefinition-stockholm-genomic-nas-number-of-reads.md)
+* [Stockholm Genomic Nucleic Acid Sequencing Extension Read Cycle](StructureDefinition-stockholm-genomic-nas-read-cycle.md)
+* [Stockholm Genomic Procedure Nucleic Acid Sequencing Result](StructureDefinition-stockholm-genomic-nucleic-acid-sequencing-extension-result.md)
+* [Stockholm Genomic Procedure Focus Extension](StructureDefinition-stockholm-genomic-procedure-extension-focus.md)
+* [Stockholm Genomic Procedure Extension Laboratory Process](StructureDefinition-stockholm-genomic-procedure-extension-laboratory-process.md)
+* [Stockholm Genomic Procedure Extension Nucleic Acid Sequencing](StructureDefinition-stockholm-genomic-procedure-extension-nucleic-acid-sequencing.md)
+* [Stockholm Genomic Specimen Extension Source](StructureDefinition-stockholm-genomic-specimen-extension-source.md)
+* [Stockholm Genomic Specimen Extension Tumour Specimen](StructureDefinition-stockholm-genomic-specimen-extension-tumour-specimen.md)
+* [Stockholm Genomic Study Analysis Extension Analysis Pipeline](StructureDefinition-stockholm-genomic-study-analysis-extension-analysis-pipeline.md)
+
+### CapabilityStatements
+
+* [GDR Capability Statement](CapabilityStatement-GDRCapabilityStatement.md)
+
 ### ImplementationGuides
 
 * [Region Stockholm Genomic Data Repository FHIR Implementation Guide](ImplementationGuide-regionstockholm.gdr.md)
+
+### Examples
+
+* [StockholmGenomicBundleExample (Bundle)](Bundle-StockholmGenomicBundleExample.md)
+* [BioinformaticsPipelineDevice-Example (Device)](Device-BioinformaticsPipelineDevice-Example.md)
+* [NanoporeSequencingPlatform-Example (Device)](Device-NanoporeSequencingPlatform-Example.md)
+* [StockholmGenomicDataFileExample (DocumentReference)](DocumentReference-StockholmGenomicDataFileExample.md)
+* [StockholmGenomicPatientExample (Patient)](Patient-StockholmGenomicPatientExample.md)
+* [StockholmGenomicProcedureLaboratoryProcessExample (Procedure)](Procedure-StockholmGenomicProcedureLaboratoryProcessExample.md)
+* [StockholmGenomicProcedureLibraryPreparationExample (Procedure)](Procedure-StockholmGenomicProcedureLibraryPreparationExample.md)
+* [StockholmGenomicProcedureNucleicAcidSequencingExample (Procedure)](Procedure-StockholmGenomicProcedureNucleicAcidSequencingExample.md)
+* [StockholmGenomicStudyAnalysisProcedureExample (Procedure)](Procedure-StockholmGenomicStudyAnalysisProcedureExample.md)
+* [StockholmGenomicStudyProcedureExample (Procedure)](Procedure-StockholmGenomicStudyProcedureExample.md)
+* [StockholmGenomicRelatedPersonExample (RelatedPerson)](RelatedPerson-StockholmGenomicRelatedPersonExample.md)
+* [StockholmGenomicSpecimenExample (Specimen)](Specimen-StockholmGenomicSpecimenExample.md)

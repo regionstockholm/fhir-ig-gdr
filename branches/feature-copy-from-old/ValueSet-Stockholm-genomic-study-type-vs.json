@@ -1,0 +1,61 @@
+{
+  "resourceType" : "ValueSet",
+  "id" : "Stockholm-genomic-study-type-vs",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: ValueSet Stockholm-genomic-study-type-vs</b></p><a name=\"Stockholm-genomic-study-type-vs\"> </a><a name=\"hcStockholm-genomic-study-type-vs\"> </a><p>Denna värdemängd inkluderar koder baserat på följande regler:</p><ul><li>Inkludera alla koder som definieras i <a href=\"CodeSystem-stockholm-genomic-study-type-cs.html\"><code>https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-type-cs</code></a><span title=\"Versionen är inte uttryckligen angiven, vilket innebär att den är fast till den version som tillhandahålls i denna specifikation\"> version &#x1F4E6;0.1.0</span></li><li>Inkludera koder från<a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Versionen är inte uttryckligen angiven. Ingen matchande Kodsystem hittades\"> version Ej angiven (använd senaste från terminologiserver)</span> där concept  härstammar från 363679005 (Imaging)</li><li>Inkludera koder från<a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Versionen är inte uttryckligen angiven. Ingen matchande Kodsystem hittades\"> version Ej angiven (använd senaste från terminologiserver)</span> där concept  härstammar från 394743007 (Gender unknown)</li><li>Inkludera koder från<a href=\"http://www.snomed.org/\"><code>http://snomed.info/sct</code></a><span title=\"Versionen är inte uttryckligen angiven. Ingen matchande Kodsystem hittades\"> version Ej angiven (använd senaste från terminologiserver)</span> där concept  härstammar från 708168004 (Mental health service)</li></ul></div>"
+  },
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/Stockholm-genomic-study-type-vs",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicStudyTypeVS",
+  "title" : "Stockholm Genomic Study Type ValueSet",
+  "status" : "draft",
+  "experimental" : false,
+  "date" : "2026-12-22T11:24:06+00:00",
+  "publisher" : "Region Stockholm",
+  "contact" : [{
+    "name" : "Region Stockholm",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.regionstockholm.se"
+    }]
+  }],
+  "description" : "Value set for genomic study types used in the Stockholm GDR implementation guide. Initial SNOMED CT bindings are included for common sequencing and genomics-analysis concepts and should be validated against the local SNOMED edition before production use.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "SE",
+      "display" : "Sweden"
+    }]
+  }],
+  "copyright" : "This value set includes content from SNOMED CT, which is copyright © 2002+ International Health",
+  "compose" : {
+    "include" : [{
+      "system" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-type-cs"
+    },
+    {
+      "system" : "http://snomed.info/sct",
+      "filter" : [{
+        "property" : "concept",
+        "op" : "descendent-of",
+        "value" : "363679005"
+      }]
+    },
+    {
+      "system" : "http://snomed.info/sct",
+      "filter" : [{
+        "property" : "concept",
+        "op" : "descendent-of",
+        "value" : "394743007"
+      }]
+    },
+    {
+      "system" : "http://snomed.info/sct",
+      "filter" : [{
+        "property" : "concept",
+        "op" : "descendent-of",
+        "value" : "708168004"
+      }]
+    }]
+  }
+}

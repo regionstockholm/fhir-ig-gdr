@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="stockholm-genomic-specimen-source"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: ValueSet stockholm-genomic-specimen-source</b></p><a name="stockholm-genomic-specimen-source"> </a><a name="hcstockholm-genomic-specimen-source"> </a><ul><li>Include dessa koder enligt definitionen i <a href="CodeSystem-stockholm-genomic-draft-cs.html"><code>https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs</code></a><span title="Versionen är inte uttryckligen angiven, vilket innebär att den är fast till den version som tillhandahålls i denna specifikation"> version &#x1F4E6;0.1.0</span><table class="none"><tr><td style="white-space:nowrap"><b>Kod</b></td><td><b>Visning</b></td></tr><tr><td><a href="CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-blood-source">blood-source</a></td><td/></tr><tr><td><a href="CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-bone-marrow-source">bone-marrow-source</a></td><td/></tr><tr><td><a href="CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-tissue-source">tissue-source</a></td><td/></tr><tr><td><a href="CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-saliva-source">saliva-source</a></td><td/></tr><tr><td><a href="CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-urine-source">urine-source</a></td><td/></tr><tr><td><a href="CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-buccal-swab-source">buccal-swab-source</a></td><td/></tr><tr><td><a href="CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-muscle-source">muscle-source</a></td><td/></tr></table></li></ul></div>
+  </text>
+  <url value="https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-specimen-source"/>
+  <version value="0.1.0"/>
+  <name value="StockholmGenomicSpecimenSourceVS"/>
+  <title value="Stockholm Genomic Specimen Source"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-22T11:24:06+00:00"/>
+  <publisher value="Region Stockholm"/>
+  <contact>
+    <name value="Region Stockholm"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.regionstockholm.se"/>
+    </telecom>
+  </contact>
+  <description value="Original biological material from which the material used for genomic analysis was obtained. For example, DNA may be extracted from a peripheral blood specimen."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="SE"/>
+      <display value="Sweden"/>
+    </coding>
+  </jurisdiction>
+  <compose>
+    <include>
+      <system value="https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs"/>
+      <concept>
+        <code value="blood-source"/>
+      </concept>
+      <concept>
+        <code value="bone-marrow-source"/>
+      </concept>
+      <concept>
+        <code value="tissue-source"/>
+      </concept>
+      <concept>
+        <code value="saliva-source"/>
+      </concept>
+      <concept>
+        <code value="urine-source"/>
+      </concept>
+      <concept>
+        <code value="buccal-swab-source"/>
+      </concept>
+      <concept>
+        <code value="muscle-source"/>
+      </concept>
+    </include>
+  </compose>
+</ValueSet>

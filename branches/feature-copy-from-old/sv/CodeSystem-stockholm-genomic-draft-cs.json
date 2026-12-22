@@ -1,0 +1,98 @@
+{
+  "resourceType" : "CodeSystem",
+  "id" : "stockholm-genomic-draft-cs",
+  "language" : "sv",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: CodeSystem stockholm-genomic-draft-cs</b></p><a name=\"stockholm-genomic-draft-cs\"> </a><a name=\"hcstockholm-genomic-draft-cs\"> </a><p>Detta case-sensitive kodsystem <code>https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs</code> definierar följande koder:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Kod</b></td></tr><tr><td style=\"white-space:nowrap\">germline-variation<a name=\"stockholm-genomic-draft-cs-germline-variation\"> </a></td></tr><tr><td style=\"white-space:nowrap\">somatic-variation<a name=\"stockholm-genomic-draft-cs-somatic-variation\"> </a></td></tr><tr><td style=\"white-space:nowrap\">metagenomic<a name=\"stockholm-genomic-draft-cs-metagenomic\"> </a></td></tr><tr><td style=\"white-space:nowrap\">whole-genome-sequencing<a name=\"stockholm-genomic-draft-cs-whole-genome-sequencing\"> </a></td></tr><tr><td style=\"white-space:nowrap\">whole-exome-sequencing<a name=\"stockholm-genomic-draft-cs-whole-exome-sequencing\"> </a></td></tr><tr><td style=\"white-space:nowrap\">whole-transcriptome-sequencing<a name=\"stockholm-genomic-draft-cs-whole-transcriptome-sequencing\"> </a></td></tr><tr><td style=\"white-space:nowrap\">gene-panel-sequencing<a name=\"stockholm-genomic-draft-cs-gene-panel-sequencing\"> </a></td></tr><tr><td style=\"white-space:nowrap\">chromosomal-microarray-analysis<a name=\"stockholm-genomic-draft-cs-chromosomal-microarray-analysis\"> </a></td></tr><tr><td style=\"white-space:nowrap\">methylation-array-analysis<a name=\"stockholm-genomic-draft-cs-methylation-array-analysis\"> </a></td></tr><tr><td style=\"white-space:nowrap\">optical-genome-mapping<a name=\"stockholm-genomic-draft-cs-optical-genome-mapping\"> </a></td></tr><tr><td style=\"white-space:nowrap\">blood-source<a name=\"stockholm-genomic-draft-cs-blood-source\"> </a></td></tr><tr><td style=\"white-space:nowrap\">bone-marrow-source<a name=\"stockholm-genomic-draft-cs-bone-marrow-source\"> </a></td></tr><tr><td style=\"white-space:nowrap\">tissue-source<a name=\"stockholm-genomic-draft-cs-tissue-source\"> </a></td></tr><tr><td style=\"white-space:nowrap\">saliva-source<a name=\"stockholm-genomic-draft-cs-saliva-source\"> </a></td></tr><tr><td style=\"white-space:nowrap\">urine-source<a name=\"stockholm-genomic-draft-cs-urine-source\"> </a></td></tr><tr><td style=\"white-space:nowrap\">buccal-swab-source<a name=\"stockholm-genomic-draft-cs-buccal-swab-source\"> </a></td></tr><tr><td style=\"white-space:nowrap\">muscle-source<a name=\"stockholm-genomic-draft-cs-muscle-source\"> </a></td></tr><tr><td style=\"white-space:nowrap\">dna-material<a name=\"stockholm-genomic-draft-cs-dna-material\"> </a></td></tr><tr><td style=\"white-space:nowrap\">rna-material<a name=\"stockholm-genomic-draft-cs-rna-material\"> </a></td></tr><tr><td style=\"white-space:nowrap\">cfdna-material<a name=\"stockholm-genomic-draft-cs-cfdna-material\"> </a></td></tr><tr><td style=\"white-space:nowrap\">miRNA-material<a name=\"stockholm-genomic-draft-cs-miRNA-material\"> </a></td></tr></table></div>"
+  },
+  "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs",
+  "version" : "0.1.0",
+  "name" : "StockholmGenomicDraftCS",
+  "title" : "Stockholm Genomic Draft Code System",
+  "status" : "draft",
+  "experimental" : true,
+  "date" : "2026-12-22T11:24:06+00:00",
+  "publisher" : "Region Stockholm",
+  "contact" : [{
+    "name" : "Region Stockholm",
+    "telecom" : [{
+      "system" : "url",
+      "value" : "https://www.regionstockholm.se"
+    }]
+  }],
+  "description" : "Provisional codes used by draft genomic value sets. The codes and their intended meanings require terminology review before use.",
+  "jurisdiction" : [{
+    "coding" : [{
+      "system" : "urn:iso:std:iso:3166",
+      "code" : "SE",
+      "display" : "Sweden"
+    }]
+  }],
+  "caseSensitive" : true,
+  "content" : "complete",
+  "count" : 21,
+  "concept" : [{
+    "code" : "germline-variation"
+  },
+  {
+    "code" : "somatic-variation"
+  },
+  {
+    "code" : "metagenomic"
+  },
+  {
+    "code" : "whole-genome-sequencing"
+  },
+  {
+    "code" : "whole-exome-sequencing"
+  },
+  {
+    "code" : "whole-transcriptome-sequencing"
+  },
+  {
+    "code" : "gene-panel-sequencing"
+  },
+  {
+    "code" : "chromosomal-microarray-analysis"
+  },
+  {
+    "code" : "methylation-array-analysis"
+  },
+  {
+    "code" : "optical-genome-mapping"
+  },
+  {
+    "code" : "blood-source"
+  },
+  {
+    "code" : "bone-marrow-source"
+  },
+  {
+    "code" : "tissue-source"
+  },
+  {
+    "code" : "saliva-source"
+  },
+  {
+    "code" : "urine-source"
+  },
+  {
+    "code" : "buccal-swab-source"
+  },
+  {
+    "code" : "muscle-source"
+  },
+  {
+    "code" : "dna-material"
+  },
+  {
+    "code" : "rna-material"
+  },
+  {
+    "code" : "cfdna-material"
+  },
+  {
+    "code" : "miRNA-material"
+  }]
+}

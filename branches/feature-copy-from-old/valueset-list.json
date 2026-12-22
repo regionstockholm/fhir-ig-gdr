@@ -1,3 +1,94 @@
 {
-  "codeSystems" : []
+  "codeSystems" : [{
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/Stockholm-genomic-study-type-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicStudyTypeVS",
+    "title" : "Stockholm Genomic Study Type ValueSet",
+    "description" : "Value set for genomic study types used in the Stockholm GDR implementation guide. Initial SNOMED CT bindings are included for common sequencing and genomics-analysis concepts and should be validated against the local SNOMED edition before production use.",
+    "systems" : ["https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-type-cs",
+    "http://snomed.info/sct"]
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-analysis-focus",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicAnalysisFocusVS",
+    "title" : "Stockholm Genomic Analysis Focus",
+    "description" : "Biological target or scope of a genomic analysis.\r\nThe members are provisional and require review to confirm the intended\r\nscope of analysis focus.",
+    "systems" : ["https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs"]
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-analysis-method",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicAnalysisMethodVS",
+    "title" : "Stockholm Genomic Analysis Method",
+    "description" : "Techniques used to perform genomic analyses.\r\nThe concepts describe the analysis method, rather than the complete\r\nlaboratory procedure or its execution status.",
+    "systems" : ["https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs"]
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-device-status-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicDeviceStatusVS",
+    "title" : "Stockholm Allowed Device Statuses",
+    "description" : "Restricts Device.status to active or inactive.",
+    "systems" : ["http://hl7.org/fhir/device-status"]
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-device-type-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicDeviceTypeVS",
+    "title" : "Stockholm Genomic Device Types",
+    "description" : "Allowed types of genomic devices at Stockholm.",
+    "systems" : ["https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-device-type-cs"]
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-procedure-status-vs",
+    "version" : "0.1.0",
+    "status" : "active",
+    "name" : "StockholmGenomicProcedureStatusVS",
+    "title" : "Stockholm Genomic Procedure Status ValueSet",
+    "description" : "Begränsar status till endast 'completed' och 'in-progress' för Stockholm Genomic Procedure.",
+    "systems" : ["http://hl7.org/fhir/event-status"]
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-read-type-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicNucleicAcidSequencingReadTypeVS",
+    "title" : "Stockholm Genomic Read Type ValueSet",
+    "description" : "Allowed read types for sequencing parameters.",
+    "systems" : ["https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-read-type-cs"]
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-specimen-source",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicSpecimenSourceVS",
+    "title" : "Stockholm Genomic Specimen Source",
+    "description" : "Original biological material from which the material used for genomic analysis was obtained. For example, DNA may be extracted from a peripheral blood specimen.",
+    "systems" : ["https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs"]
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-specimen-type",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicSpecimenTypeVS",
+    "title" : "Stockholm Genomic Specimen Type",
+    "description" : "Types of material used for genomic analysis. In this draft, the scope is extracted nucleic acid material.",
+    "systems" : ["https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs"]
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-study-data-format-vs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicStudyDataFormatVS",
+    "title" : "Stockholm Genomic Study Data Format ValueSet",
+    "description" : "Extends the HL7 genomics-reporting genomic-study-data-format value set with Stockholm-specific codes.",
+    "systems" : ["http://hl7.org/fhir/uv/genomics-reporting/CodeSystem/genomic-study-data-format-cs",
+    "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs"]
+  }]
 }

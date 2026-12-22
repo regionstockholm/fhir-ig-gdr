@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Procedure xmlns="http://hl7.org/fhir">
+  <id value="StockholmGenomicProcedureLaboratoryProcessExample"/>
+  <meta>
+    <profile value="https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-laboratory-process"/>
+  </meta>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: Procedure StockholmGenomicProcedureLaboratoryProcessExample</b></p><a name="StockholmGenomicProcedureLaboratoryProcessExample"> </a><a name="hcStockholmGenomicProcedureLaboratoryProcessExample"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-stockholm-genomic-procedure-laboratory-process.html">Stockholm Genomic ProcedureLaboratory Process</a></p></div><p><b>Stockholm Genomic Procedure Extension Library Preparation</b>: <a href="Procedure-StockholmGenomicProcedureLibraryPreparationExample.html">Procedure Specimen preparation (procedure)</a></p><p><b>Stockholm Genomic Procedure Extension Nucleic Acid Sequencing</b>: <a href="Procedure-StockholmGenomicProcedureNucleicAcidSequencingExample.html">Procedure: extension = -&gt;DocumentReference: status = current,100000,,-&gt;Specimen: identifier = Placer Identifier: SPEC-1001,Filler Identifier: LAB-2001; status = completed; category = Nucleic acid sequencing (procedure)</a></p><p><b>Stockholm Genomic Procedure Focus Extension</b>: <a href="Specimen-StockholmGenomicSpecimenExample.html">Specimen: identifier = Placer Identifier: SPEC-1001,Filler Identifier: LAB-2001</a></p><p><b>status</b>: Completed</p><p><b>code</b>: <span title="Koder:{http://snomed.info/sct 108252007}">Laboratory procedure (procedure)</span></p><p><b>subject</b>: <a href="Patient-StockholmGenomicPatientExample.html">Anonym patient Female, Födelsedatum: 1985-01-01 ( urn:oid:1.2.3.4.5#P-1001)</a></p><h3>Performers</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Actor</b></td><td><b>OnBehalfOf</b></td></tr><tr><td style="display: none">*</td><td>Identifier: <code>https://example.org/fhir/NamingSystem/organization</code>/example-laboratory</td><td>Identifier: <code>https://example.org/fhir/NamingSystem/organization</code>/example-requester</td></tr></table></div>
+  </text>
+  <extension url="https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/StockholmGenomicProcedureExtensionLibraryPreparation">
+    <valueReference>
+      <reference value="Procedure/StockholmGenomicProcedureLibraryPreparationExample"/>
+    </valueReference>
+  </extension>
+  <extension url="https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-extension-nucleic-acid-sequencing">
+    <valueReference>
+      <reference value="Procedure/StockholmGenomicProcedureNucleicAcidSequencingExample"/>
+    </valueReference>
+  </extension>
+  <extension url="https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-extension-focus">
+    <valueReference>
+      <reference value="Specimen/StockholmGenomicSpecimenExample"/>
+    </valueReference>
+  </extension>
+  <status value="completed"/>
+  <code>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <code value="108252007"/>
+      <display value="Laboratory procedure (procedure)"/>
+    </coding>
+  </code>
+  <subject>
+    <reference value="Patient/StockholmGenomicPatientExample"/>
+  </subject>
+  <performer>
+    <actor>
+      <type value="Organization"/>
+      <identifier>
+        <system value="https://example.org/fhir/NamingSystem/organization"/>
+        <value value="example-laboratory"/>
+      </identifier>
+    </actor>
+    <onBehalfOf>
+      <type value="Organization"/>
+      <identifier>
+        <system value="https://example.org/fhir/NamingSystem/organization"/>
+        <value value="example-requester"/>
+      </identifier>
+    </onBehalfOf>
+  </performer>
+</Procedure>

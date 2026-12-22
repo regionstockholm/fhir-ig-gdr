@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Device xmlns="http://hl7.org/fhir">
+  <id value="BioinformaticsPipelineDevice-Example"/>
+  <meta>
+    <profile value="https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-device"/>
+  </meta>
+  <language value="sv"/>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Genererad berättande text: Device BioinformaticsPipelineDevice-Example</b></p><a name="BioinformaticsPipelineDevice-Example"> </a><a name="hcBioinformaticsPipelineDevice-Example"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profil: <a href="StructureDefinition-stockholm-genomic-device.html">Stockholm Device</a></p></div><p><b>Stockholm Genomic Extension Device Documentation</b>: urn:placeholder:device-documentation:bioinformatics-pipeline</p><p><b>identifier</b>: <a href="http://terminology.hl7.org/6.1.0/NamingSystem-uri.html" title="As defined by RFC 3986 (http://www.ietf.org/rfc/rfc3986.txt)(with many schemes defined in many RFCs). For OIDs and UUIDs, use the URN form (urn:oid:(note: lowercase) and urn:uuid:). See http://www.ietf.org/rfc/rfc3001.txt and http://www.ietf.org/rfc/rfc4122.txt 
+
+This oid is used as an identifier II.root to indicate the the extension is an absolute URI (technically, an IRI). Typically, this is used for OIDs and GUIDs. Note that when this OID is used with OIDs and GUIDs, the II.extension should start with urn:oid or urn:uuid: 
+
+Note that this OID is created to aid with interconversion between CDA and FHIR - FHIR uses urn:ietf:rfc:3986 as equivalent to this OID. URIs as identifiers appear more commonly in FHIR.
+
+This OID may also be used in CD.codeSystem.">Uniform Resource Identifier (URI)</a>/urn:uuid:1b6b25f0-1a1f-4b66-9c3e-9df2a9c6d0a1</p><p><b>status</b>: Active</p><p><b>manufacturer</b>: Laboratory - Bioinformatics</p><p><b>serialNumber</b>: BIOINF-PIPELINE-0001</p><h3>DeviceNames</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Name</b></td><td><b>Type</b></td></tr><tr><td style="display: none">*</td><td>GDR Bioinformatic Variant Calling Pipeline</td><td>Model name</td></tr></table><p><b>type</b>: <span title="Koder:{https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-device-type-cs bioinformatic-pipeline}">Bioinformatic pipeline</span></p><h3>Versions</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Value</b></td></tr><tr><td style="display: none">*</td><td>v2.3.1</td></tr></table></div>
+  </text>
+  <extension url="https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-extension-device-documentation">
+    <valueUri value="urn:placeholder:device-documentation:bioinformatics-pipeline"/>
+  </extension>
+  <identifier>
+    <system value="urn:ietf:rfc:3986"/>
+    <value value="urn:uuid:1b6b25f0-1a1f-4b66-9c3e-9df2a9c6d0a1"/>
+  </identifier>
+  <status value="active"/>
+  <manufacturer value="Laboratory - Bioinformatics"/>
+  <serialNumber value="BIOINF-PIPELINE-0001"/>
+  <deviceName>
+    <name value="GDR Bioinformatic Variant Calling Pipeline"/>
+    <type value="model-name"/>
+  </deviceName>
+  <type>
+    <coding>
+      <system value="https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-device-type-cs"/>
+      <code value="bioinformatic-pipeline"/>
+      <display value="Bioinformatic pipeline"/>
+    </coding>
+    <text value="Bioinformatic pipeline"/>
+  </type>
+  <version>
+    <value value="v2.3.1"/>
+  </version>
+</Device>

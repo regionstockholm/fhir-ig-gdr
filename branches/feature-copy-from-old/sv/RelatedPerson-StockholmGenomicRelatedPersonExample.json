@@ -1,0 +1,26 @@
+{
+  "resourceType" : "RelatedPerson",
+  "id" : "StockholmGenomicRelatedPersonExample",
+  "meta" : {
+    "profile" : ["https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-related-person"]
+  },
+  "language" : "sv",
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: RelatedPerson StockholmGenomicRelatedPersonExample</b></p><a name=\"StockholmGenomicRelatedPersonExample\"> </a><a name=\"hcStockholmGenomicRelatedPersonExample\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-stockholm-genomic-related-person.html\">Stockholm Genomic Related Person</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Anonymous Related Person - mother (urn:oid:1.2.3.4.7#RP-1001)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"The patient this person is related to\">Patient:</td><td colspan=\"3\"><a href=\"Patient-StockholmGenomicPatientExample.html\">Anonym patient Female, Födelsedatum: 1985-01-01 ( urn:oid:1.2.3.4.5#P-1001)</a></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"The nature of the relationship between the patient and the related person\">Relationship:</td><td colspan=\"3\"><span title=\"Koder:{http://terminology.hl7.org/CodeSystem/v3-RoleCode MTH}\">mother</span></td></tr></table></div>"
+  },
+  "identifier" : [{
+    "system" : "urn:oid:1.2.3.4.7",
+    "value" : "RP-1001"
+  }],
+  "patient" : {
+    "reference" : "Patient/StockholmGenomicPatientExample"
+  },
+  "relationship" : [{
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+      "code" : "MTH",
+      "display" : "mother"
+    }]
+  }]
+}

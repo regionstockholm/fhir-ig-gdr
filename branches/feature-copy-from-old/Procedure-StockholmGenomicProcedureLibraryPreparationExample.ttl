@@ -1,0 +1,83 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sct: <http://snomed.info/id/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pub.regionstockholm.se/fhir/implementationguide/gdr/Procedure/StockholmGenomicProcedureLibraryPreparationExample> a fhir:Procedure ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "StockholmGenomicProcedureLibraryPreparationExample"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-library-preparation" ;
+       fhir:index 0 ;
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-library-preparation>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: Procedure StockholmGenomicProcedureLibraryPreparationExample</b></p><a name=\"StockholmGenomicProcedureLibraryPreparationExample\"> </a><a name=\"hcStockholmGenomicProcedureLibraryPreparationExample\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profil: <a href=\"StructureDefinition-stockholm-genomic-procedure-library-preparation.html\">Stockholm Genomic Library Preparation</a></p></div><p><b>Stockholm Genomic Library Preparation Extension Panel Name</b>: Test panel</p><p><b>Stockholm Genomic Procedure Focus Extension</b>: <a href=\"Specimen-StockholmGenomicSpecimenExample.html\">Specimen: identifier = Placer Identifier: SPEC-1001,Filler Identifier: LAB-2001</a></p><p><b>partOf</b>: <a href=\"Procedure-StockholmGenomicProcedureLaboratoryProcessExample.html\">Procedure Laboratory procedure (procedure)</a></p><p><b>status</b>: Completed</p><p><b>code</b>: <span title=\"Koder:{http://snomed.info/sct 56245008}\">Specimen preparation (procedure)</span></p><p><b>subject</b>: <a href=\"Patient-StockholmGenomicPatientExample.html\">Anonym patient Female, Födelsedatum: 1985-01-01 ( urn:oid:1.2.3.4.5#P-1001)</a></p><h3>Performers</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Actor</b></td><td><b>OnBehalfOf</b></td></tr><tr><td style=\"display: none\">*</td><td>Identifier: <code>https://example.org/fhir/NamingSystem/organization</code>/example-laboratory</td><td>Identifier: <code>https://example.org/fhir/NamingSystem/organization</code>/example-requester</td></tr></table><p><b>usedReference</b>: <a href=\"Device-BioinformaticsPipelineDevice-Example.html\">Device: extension = urn:placeholder:device-documentation:bioinformatics-pipeline; identifier = UUID:1b6b25f0-1a1f-4b66-9c3e-9df2a9c6d0a1; status = active; manufacturer = Laboratory - Bioinformatics; serialNumber = BIOINF-PIPELINE-0001; type = Bioinformatic pipeline</a></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-library-preparation-extension-panel-name" ] ;
+     fhir:Extension.valueString [ fhir:value "Test panel" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Extension.url [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/stockholm-genomic-procedure-extension-focus" ] ;
+     fhir:Extension.valueReference [
+       fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Specimen/StockholmGenomicSpecimenExample> ;
+       fhir:Reference.reference [ fhir:value "Specimen/StockholmGenomicSpecimenExample" ]
+     ]
+  ] ;
+  fhir:Procedure.partOf [
+     fhir:index 0 ;
+     fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Procedure/StockholmGenomicProcedureLaboratoryProcessExample> ;
+     fhir:Reference.reference [ fhir:value "Procedure/StockholmGenomicProcedureLaboratoryProcessExample" ]
+  ] ;
+  fhir:Procedure.status [ fhir:value "completed"] ;
+  fhir:Procedure.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       a sct:56245008 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "56245008" ] ;
+       fhir:Coding.display [ fhir:value "Specimen preparation (procedure)" ]
+     ]
+  ] ;
+  fhir:Procedure.subject [
+     fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Patient/StockholmGenomicPatientExample> ;
+     fhir:Reference.reference [ fhir:value "Patient/StockholmGenomicPatientExample" ]
+  ] ;
+  fhir:Procedure.performer [
+     fhir:index 0 ;
+     fhir:Procedure.performer.actor [
+       fhir:Reference.type [ fhir:value "Organization" ] ;
+       fhir:Reference.identifier [
+         fhir:Identifier.system [ fhir:value "https://example.org/fhir/NamingSystem/organization" ] ;
+         fhir:Identifier.value [ fhir:value "example-laboratory" ]
+       ]
+     ] ;
+     fhir:Procedure.performer.onBehalfOf [
+       fhir:Reference.type [ fhir:value "Organization" ] ;
+       fhir:Reference.identifier [
+         fhir:Identifier.system [ fhir:value "https://example.org/fhir/NamingSystem/organization" ] ;
+         fhir:Identifier.value [ fhir:value "example-requester" ]
+       ]
+     ]
+  ] ;
+  fhir:Procedure.usedReference [
+     fhir:index 0 ;
+     fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Device/BioinformaticsPipelineDevice-Example> ;
+     fhir:Reference.reference [ fhir:value "Device/BioinformaticsPipelineDevice-Example" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://pub.regionstockholm.se/fhir/implementationguide/gdr/Procedure/StockholmGenomicProcedureLibraryPreparationExample.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

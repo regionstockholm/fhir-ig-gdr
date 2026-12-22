@@ -1,3 +1,144 @@
 {
-  "codeSystems" : []
+  "codeSystems" : [{
+    "url" : "http://hl7.org/fhir/device-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "FHIRDeviceStatus",
+    "title" : "FHIRDeviceStatus",
+    "description" : "The availability status of the device.",
+    "oids" : ["2.16.840.1.113883.4.642.4.210"],
+    "uses" : {
+    },
+    "ValueSet-stockholm-genomic-device-status-vs.html" : "Stockholm Allowed Device Statuses"
+  },
+  {
+    "url" : "http://hl7.org/fhir/event-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "EventStatus",
+    "title" : "EventStatus",
+    "description" : "Codes identifying the lifecycle stage of an event.",
+    "oids" : ["2.16.840.1.113883.4.642.4.110"],
+    "uses" : {
+    },
+    "ValueSet-stockholm-genomic-procedure-status-vs.html" : "Stockholm Genomic Procedure Status ValueSet"
+  },
+  {
+    "url" : "http://hl7.org/fhir/specimen-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SpecimenStatus",
+    "title" : "SpecimenStatus",
+    "description" : "Codes providing the status/availability of a specimen.",
+    "oids" : ["2.16.840.1.113883.4.642.4.472"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R4/valueset-specimen-status.html" : "SpecimenStatus"
+  },
+  {
+    "url" : "http://snomed.info/sct",
+    "version" : null,
+    "status" : "active",
+    "name" : "SNOMED_CT",
+    "title" : "SNOMED CT (all versions)",
+    "description" : "SNOMED CT is the most comprehensive and precise clinical health terminology product in the world, owned and distributed around the world by The International Health Terminology Standards Development Organisation (IHTSDO).",
+    "oids" : ["2.16.840.1.113883.6.96"],
+    "uses" : {
+    },
+    "ValueSet-Stockholm-genomic-study-type-vs.html" : "Stockholm Genomic Study Type ValueSet"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/v2-0131",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "ContactRole2",
+    "title" : "contactRole2",
+    "description" : "Code system of concepts which specify a relationship role that the next of kin/associated parties plays with regard to the patient. Also used in referrals, for example, it may be necessary to identify the contact representative at the clinic that sent a referral. Used in HL7 Version 2 messaging in the NK1 and CTD segments after 2.5, when it replace 2.16.840.1.113883.18.57.",
+    "oids" : ["2.16.840.1.113883.18.58"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R4/valueset-relatedperson-relationshiptype.html" : "Patient relationship type"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/v2-0487",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "SpecimenType",
+    "title" : "specimenType",
+    "description" : "HL7-defined code system of concepts that describe the precise nature of an entity that may be used as the source material for an observation.  This is one of two code systems that are used instead of table 0070 (code system 2.16.840.1.113883.18.28) which conflated specimen types and specimen collection methods.   Used in HL7 Version 2.x messaging in the SPM segment.",
+    "oids" : ["2.16.840.1.113883.18.311"],
+    "uses" : {
+    },
+    "http://terminology.hl7.org/7.5.0/ValueSet-v2-0487.html" : "hl7VS-specimenType"
+  },
+  {
+    "url" : "http://terminology.hl7.org/CodeSystem/v3-RoleCode",
+    "version" : "4.0.0",
+    "status" : "active",
+    "name" : "RoleCode",
+    "title" : "RoleCode",
+    "description" : "A set of codes further specifying the kind of Role; specific classification codes for further qualifying RoleClass codes.",
+    "oids" : ["2.16.840.1.113883.5.111"],
+    "uses" : {
+    },
+    "http://hl7.org/fhir/R4/valueset-relatedperson-relationshiptype.html" : "Patient relationship type"
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-device-type-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicDeviceTypeCS",
+    "title" : "Stockholm Genomic Device Type CodeSystem",
+    "description" : "Custom code system representing genomic device types from the mindmap.",
+    "uses" : {
+    },
+    "ValueSet-stockholm-genomic-device-type-vs.html" : "Stockholm Genomic Device Types"
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicDraftCS",
+    "title" : "Stockholm Genomic Draft Code System",
+    "description" : "Provisional codes used by draft genomic value sets. The codes and their intended meanings require terminology review before use.",
+    "uses" : {
+    },
+    "ValueSet-stockholm-genomic-analysis-focus.html" : "Stockholm Genomic Analysis Focus",
+    "ValueSet-stockholm-genomic-specimen-type.html" : "Stockholm Genomic Specimen Type",
+    "ValueSet-stockholm-genomic-analysis-method.html" : "Stockholm Genomic Analysis Method",
+    "ValueSet-stockholm-genomic-specimen-source.html" : "Stockholm Genomic Specimen Source"
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-read-type-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicReadTypeCS",
+    "title" : "Stockholm Genomic Read Type CodeSystem",
+    "description" : "Read type used in nucleic acid sequencing quality parameters.",
+    "uses" : {
+    },
+    "ValueSet-stockholm-genomic-read-type-vs.html" : "Stockholm Genomic Read Type ValueSet"
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicStudyDataFormatCS",
+    "title" : "Stockholm Genomic Study Data Format Code System",
+    "description" : "Local Stockholm-specific genomic study data format codes.",
+    "uses" : {
+    },
+    "ValueSet-stockholm-genomic-study-data-format-vs.html" : "Stockholm Genomic Study Data Format ValueSet"
+  },
+  {
+    "url" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-type-cs",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "StockholmGenomicStudyTypeCS",
+    "title" : "Stockholm Genomic Study Type CodeSystem",
+    "description" : "Local Stockholm-specific genomic study type codes.",
+    "uses" : {
+    },
+    "ValueSet-Stockholm-genomic-study-type-vs.html" : "Stockholm Genomic Study Type ValueSet"
+  }]
 }

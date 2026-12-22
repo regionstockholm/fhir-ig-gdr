@@ -1,0 +1,77 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-analysis-method> a fhir:ValueSet ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "stockholm-genomic-analysis-method"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Genererad berättande text: ValueSet stockholm-genomic-analysis-method</b></p><a name=\"stockholm-genomic-analysis-method\"> </a><a name=\"hcstockholm-genomic-analysis-method\"> </a><ul><li>Include dessa koder enligt definitionen i <a href=\"CodeSystem-stockholm-genomic-draft-cs.html\"><code>https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs</code></a><span title=\"Versionen är inte uttryckligen angiven, vilket innebär att den är fast till den version som tillhandahålls i denna specifikation\"> version ?0.1.0</span><table class=\"none\"><tr><td style=\"white-space:nowrap\"><b>Kod</b></td><td><b>Visning</b></td></tr><tr><td><a href=\"CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-whole-genome-sequencing\">whole-genome-sequencing</a></td><td/></tr><tr><td><a href=\"CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-whole-exome-sequencing\">whole-exome-sequencing</a></td><td/></tr><tr><td><a href=\"CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-whole-transcriptome-sequencing\">whole-transcriptome-sequencing</a></td><td/></tr><tr><td><a href=\"CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-gene-panel-sequencing\">gene-panel-sequencing</a></td><td/></tr><tr><td><a href=\"CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-chromosomal-microarray-analysis\">chromosomal-microarray-analysis</a></td><td/></tr><tr><td><a href=\"CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-methylation-array-analysis\">methylation-array-analysis</a></td><td/></tr><tr><td><a href=\"CodeSystem-stockholm-genomic-draft-cs.html#stockholm-genomic-draft-cs-optical-genome-mapping\">optical-genome-mapping</a></td><td/></tr></table></li></ul></div>"
+  ] ;
+  fhir:ValueSet.url [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-analysis-method"] ;
+  fhir:ValueSet.version [ fhir:value "0.1.0"] ;
+  fhir:ValueSet.name [ fhir:value "StockholmGenomicAnalysisMethodVS"] ;
+  fhir:ValueSet.title [ fhir:value "Stockholm Genomic Analysis Method"] ;
+  fhir:ValueSet.status [ fhir:value "draft"] ;
+  fhir:ValueSet.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-22T11:24:06+00:00"^^xsd:dateTime] ;
+  fhir:ValueSet.publisher [ fhir:value "Region Stockholm"] ;
+  fhir:ValueSet.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "Region Stockholm" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.regionstockholm.se" ]
+     ]
+  ] ;
+  fhir:ValueSet.description [ fhir:value "Techniques used to perform genomic analyses.\r\nThe concepts describe the analysis method, rather than the complete\r\nlaboratory procedure or its execution status."] ;
+  fhir:ValueSet.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "SE" ] ;
+       fhir:Coding.display [ fhir:value "Sweden" ]
+     ]
+  ] ;
+  fhir:ValueSet.compose [
+     fhir:ValueSet.compose.include [
+       fhir:index 0 ;
+       fhir:ValueSet.compose.include.system [ fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs" ] ;
+       fhir:ValueSet.compose.include.concept [
+         fhir:index 0 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "whole-genome-sequencing" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "whole-exome-sequencing" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "whole-transcriptome-sequencing" ]
+       ], [
+         fhir:index 3 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "gene-panel-sequencing" ]
+       ], [
+         fhir:index 4 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "chromosomal-microarray-analysis" ]
+       ], [
+         fhir:index 5 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "methylation-array-analysis" ]
+       ], [
+         fhir:index 6 ;
+         fhir:ValueSet.compose.include.concept.code [ fhir:value "optical-genome-mapping" ]
+       ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<https://pub.regionstockholm.se/fhir/implementationguide/gdr/ValueSet/stockholm-genomic-analysis-method.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

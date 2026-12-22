@@ -1,1 +1,6 @@
 URL,Version,Status,OIDs,Name,Title,Description,Used
+https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-device-type-cs,0.1.0,draft,,StockholmGenomicDeviceTypeCS,Stockholm Genomic Device Type CodeSystem,"Custom code system representing genomic device types from the mindmap.",
+https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-draft-cs,0.1.0,draft,,StockholmGenomicDraftCS,Stockholm Genomic Draft Code System,"Provisional codes used by draft genomic value sets. The codes and their intended meanings require terminology review before use.",
+https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-read-type-cs,0.1.0,draft,,StockholmGenomicReadTypeCS,Stockholm Genomic Read Type CodeSystem,"Read type used in nucleic acid sequencing quality parameters.",
+https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-data-format-cs,0.1.0,draft,,StockholmGenomicStudyDataFormatCS,Stockholm Genomic Study Data Format Code System,"Local Stockholm-specific genomic study data format codes.",
+https://pub.regionstockholm.se/fhir/implementationguide/gdr/CodeSystem/stockholm-genomic-study-type-cs,0.1.0,draft,,StockholmGenomicStudyTypeCS,Stockholm Genomic Study Type CodeSystem,"Local Stockholm-specific genomic study type codes.",
