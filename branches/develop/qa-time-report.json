@@ -1,0 +1,287 @@
+{
+  "date" : "Tue, 22 Dec, 2026 08:13:46 +0000",
+  "doco" : "For each file: start is seconds after start activity occurred. Length = milliseconds activity took",
+  "files" : [{
+    "name" : "/fsh-generated/resources/ImplementationGuide-regionstockholm.gdr.json",
+    "size" : 4240,
+    "processes" : [{
+      "activity" : "load",
+      "start" : 33,
+      "length" : 15
+    },
+    {
+      "activity" : "checkR4R4B",
+      "start" : 34,
+      "length" : 13
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 34,
+      "length" : 181
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 3151
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 39,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 119
+    },
+    {
+      "activity" : "generate2",
+      "start" : 41,
+      "length" : 72
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 49,
+      "length" : 2
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 52,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/Patient-ExamplePatientExample.json",
+    "size" : 506,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 3
+    },
+    {
+      "activity" : "load-configure",
+      "start" : 34,
+      "length" : 1
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 34,
+      "length" : 412
+    },
+    {
+      "activity" : "validate",
+      "start" : 39,
+      "length" : 6
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 10
+    },
+    {
+      "activity" : "generate2",
+      "start" : 41,
+      "length" : 19
+    }]
+  },
+  {
+    "name" : "fsh-generated/resources/StructureDefinition-ExamplePatient.json",
+    "size" : 1495,
+    "processes" : [{
+      "activity" : "loadResources",
+      "start" : 33,
+      "length" : 4
+    },
+    {
+      "activity" : "load",
+      "start" : 33,
+      "length" : 8
+    },
+    {
+      "activity" : "generateSnapshots",
+      "start" : 33,
+      "length" : 84
+    },
+    {
+      "activity" : "generateNarratives",
+      "start" : 34,
+      "length" : 475
+    },
+    {
+      "activity" : "validate",
+      "start" : 35,
+      "length" : 639
+    },
+    {
+      "activity" : "scanForUsageStats",
+      "start" : 39,
+      "length" : 1
+    },
+    {
+      "activity" : "generate1",
+      "start" : 39,
+      "length" : 120
+    },
+    {
+      "activity" : "generate2",
+      "start" : 41,
+      "length" : 1507
+    },
+    {
+      "activity" : "generate2",
+      "start" : 43,
+      "length" : 1202
+    },
+    {
+      "activity" : "generateValidationPack",
+      "start" : 49,
+      "length" : 11
+    },
+    {
+      "activity" : "scanExamplesForR5",
+      "start" : 52,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/includes/menu.xml",
+    "size" : 1777,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 43,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/fsh-generated/includes/fsh-link-references.md",
+    "size" : 117
+  },
+  {
+    "name" : "/input/pagecontent/use-cases.md",
+    "size" : 551,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 43,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/security.md",
+    "size" : 300
+  },
+  {
+    "name" : "/input/pagecontent/downloads.md",
+    "size" : 582,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 43,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/expected-responses.md",
+    "size" : 259
+  },
+  {
+    "name" : "/input/pagecontent/testing.md",
+    "size" : 246,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 43,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/introduction.md",
+    "size" : 1195
+  },
+  {
+    "name" : "/input/pagecontent/roles-and-responsibilities.md",
+    "size" : 1591,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 43,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/mappings.md",
+    "size" : 2208,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 43,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/index.md",
+    "size" : 2869,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 43,
+      "length" : 2
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/rest-interactions.md",
+    "size" : 614
+  },
+  {
+    "name" : "/input/pagecontent/capabilitystatement.md",
+    "size" : 476,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 43,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/about.md",
+    "size" : 489
+  },
+  {
+    "name" : "/input/pagecontent/information-basis.md",
+    "size" : 1214,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 43,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/error-handling.md",
+    "size" : 168,
+    "processes" : [{
+      "activity" : "scan",
+      "start" : 34,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/input/pagecontent/version-history.md",
+    "size" : 219,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 43,
+      "length" : 1
+    },
+    {
+      "activity" : "generateExampleZip",
+      "start" : 49,
+      "length" : 1
+    }]
+  },
+  {
+    "name" : "/temp/pages/_includes/artifacts.xml",
+    "size" : 216
+  },
+  {
+    "name" : "/temp/pages/_includes/fragment-artifacts-table.html",
+    "size" : 4240,
+    "processes" : [{
+      "activity" : "generate2",
+      "start" : 43,
+      "length" : 1
+    }]
+  }]
+}
