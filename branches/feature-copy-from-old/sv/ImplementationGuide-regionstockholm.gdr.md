@@ -14,7 +14,7 @@
   "name" : "RegionStockholmGDR",
   "title" : "Region Stockholm Genomic Data Repository FHIR Implementation Guide",
   "status" : "draft",
-  "date" : "2026-12-22T08:15:39+00:00",
+  "date" : "2026-12-22T08:29:07+00:00",
   "publisher" : "Region Stockholm",
   "contact" : [{
     "name" : "Region Stockholm",
@@ -388,38 +388,6 @@
         "valueString" : "true"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
-    }],
-    "resource" : [{
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "StructureDefinition:resource"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "StructureDefinition-ExamplePatient.html"
-      }],
-      "reference" : {
-        "reference" : "StructureDefinition/ExamplePatient"
-      },
-      "name" : "Example Patient",
-      "description" : "A minimal example profile demonstrating how to define a FHIR profile in this guide.",
-      "exampleBoolean" : false
-    },
-    {
-      "extension" : [{
-        "url" : "http://hl7.org/fhir/tools/StructureDefinition/resource-information",
-        "valueString" : "Patient"
-      },
-      {
-        "url" : "http://hl7.org/fhir/StructureDefinition/implementationguide-page",
-        "valueUri" : "Patient-ExamplePatientExample.html"
-      }],
-      "reference" : {
-        "reference" : "Patient/ExamplePatientExample"
-      },
-      "name" : "Example Patient Example",
-      "description" : "A minimal example instance conforming to ExamplePatient.",
-      "exampleCanonical" : "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/ExamplePatient"
     }],
     "page" : {
       "nameUrl" : "toc.html",

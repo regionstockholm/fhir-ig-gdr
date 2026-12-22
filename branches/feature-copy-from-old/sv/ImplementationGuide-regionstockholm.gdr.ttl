@@ -18,7 +18,7 @@
   fhir:ImplementationGuide.name [ fhir:value "RegionStockholmGDR"] ;
   fhir:ImplementationGuide.title [ fhir:value "Region Stockholm Genomic Data Repository FHIR Implementation Guide"] ;
   fhir:ImplementationGuide.status [ fhir:value "draft"] ;
-  fhir:ImplementationGuide.date [ fhir:value "2026-12-22T08:15:39+00:00"^^xsd:dateTime] ;
+  fhir:ImplementationGuide.date [ fhir:value "2026-12-22T08:29:07+00:00"^^xsd:dateTime] ;
   fhir:ImplementationGuide.publisher [ fhir:value "Region Stockholm"] ;
   fhir:ImplementationGuide.contact [
      fhir:index -1 ;
@@ -439,38 +439,6 @@
          fhir:Extension.valueString [ fhir:value "true" ]
        ] ;
        fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
-     ] ;
-     fhir:ImplementationGuide.definition.resource [
-       fhir:index -1 ;
-       fhir:Element.extension [
-         fhir:index -1 ;
-         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
-         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
-       ] ;
-       fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/ExamplePatient> ;
-         fhir:Reference.reference [ fhir:value "StructureDefinition/ExamplePatient" ]
-       ] ;
-       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Example Patient" ] ;
-       fhir:ImplementationGuide.definition.resource.description [ fhir:value "A minimal example profile demonstrating how to define a FHIR profile in this guide." ] ;
-       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
-     ], [
-       fhir:index -1 ;
-       fhir:Element.extension [
-         fhir:index -1 ;
-         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
-         fhir:Extension.valueString [ fhir:value "Patient" ]
-       ] ;
-       fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/Patient/ExamplePatientExample> ;
-         fhir:Reference.reference [ fhir:value "Patient/ExamplePatientExample" ]
-       ] ;
-       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Example Patient Example" ] ;
-       fhir:ImplementationGuide.definition.resource.description [ fhir:value "A minimal example instance conforming to ExamplePatient." ] ;
-       fhir:ImplementationGuide.definition.resource.exampleCanonical [
-         fhir:value "https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/ExamplePatient" ;
-         fhir:link <https://pub.regionstockholm.se/fhir/implementationguide/gdr/StructureDefinition/ExamplePatient>
-       ]
      ] ;
      fhir:ImplementationGuide.definition.page [
        fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "toc.html" ] ;

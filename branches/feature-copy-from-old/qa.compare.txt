@@ -1,13 +1,11 @@
 RegionStockholmGDR : Validation Results
 =========================================
 
-err = 0, warn = 4, info = 5, broken links = 0
+err = 1, warn = 4, info = 2, broken links = 0
 $--
 Generated $--. FHIR version $-- for regionstockholm.gdr#$-- (canonical = https://pub.regionstockholm.se/fhir/implementationguide/gdr)
  Build Errors : 0 / 4 / 0
- /home/runner/work/fhir-ig-gdr/fhir-ig-gdr/fsh-generated/resources/ImplementationGuide-regionstockholm.gdr : 0 / 0 / 3
- /home/runner/work/fhir-ig-gdr/fhir-ig-gdr/fsh-generated/resources/Patient-ExamplePatientExample : 0 / 0 / 1
- /home/runner/work/fhir-ig-gdr/fhir-ig-gdr/fsh-generated/resources/StructureDefinition-ExamplePatient : 0 / 0 / 4
+ /home/runner/work/fhir-ig-gdr/fhir-ig-gdr/fsh-generated/resources/ImplementationGuide-regionstockholm.gdr : 1 / 0 / 3
 </table>
 
 == n/a ==
@@ -19,15 +17,7 @@ WARNING: 4: The HTML fragment 'globals-table.xhtml' is not included anywhere in 
 
 == fsh-generated/resources/ImplementationGuide-regionstockholm.gdr.json ==
 INFORMATION: ImplementationGuide/regionstockholm.gdr: ImplementationGuide.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
+ERROR: ImplementationGuide/regionstockholm.gdr: ImplementationGuide.definition: ImplementationGuide.definition.resource: minimum krävs = 1, men hittade endast 0 (från http://hl7.org/fhir/StructureDefinition/ImplementationGuide|4.0.1)
 INFORMATION: Resource: The resource ImplementationGuide/regionstockholm.gdr could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-
-
-== fsh-generated/resources/Patient-ExamplePatientExample.json ==
-
-
-== fsh-generated/resources/StructureDefinition-ExamplePatient.json ==
-INFORMATION: StructureDefinition/ExamplePatient: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#SE for language(s) 'sv'. The display is 'Sweden' which is a valid display for the default language
-INFORMATION: StructureDefinition/ExamplePatient: StructureDefinition.snapshot.element[4].binding.extension[0]: extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 är föråldrad med noteringen: 'Use additionalBinding extension or element instead'
-INFORMATION: Resource: The resource StructureDefinition/ExamplePatient could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 

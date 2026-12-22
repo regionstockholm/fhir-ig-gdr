@@ -21,14 +21,6 @@
 
 ## Resources
 
-### Resource Profiles
-
-* [Example Patient](StructureDefinition-ExamplePatient.md)
-
 ### ImplementationGuides
 
 * [Region Stockholm Genomic Data Repository FHIR Implementation Guide](ImplementationGuide-regionstockholm.gdr.md)
-
-### Examples
-
-* [ExamplePatientExample (Patient)](Patient-ExamplePatientExample.md)
